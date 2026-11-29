@@ -131,6 +131,17 @@
       "downloadURL": "https://github.com/team-spotube/spotube/releases/download/v6.0.0/Spotube-ios.ipa",
       "releaseTag": "v6.0.0",
       "releaseDate": "2026-11-10T03:40:12Z"
+    },
+    "StikDebug/StikDebug": {
+      "bundleIdentifier": "com.stik.stikdebug",
+      "version": "3.2.2",
+      "buildVersion": "1",
+      "sha256": "2f238d89ba828d41b7830e4b1bae44ee6fd04e50d3d8c0ffe15ad47bd66af170",
+      "size": 16924687,
+      "assetName": "StikDebug-3.2.2.ipa",
+      "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.2.2/StikDebug-3.2.2.ipa",
+      "releaseTag": "3.2.2",
+      "releaseDate": "2026-11-08T22:05:57Z"
     }
   },
   "skipped": {}

@@ -118,3 +118,10 @@ apps:
     subtitle: Open-source music streaming
     category: entertainment
     asset: "Spotube-*ios*.ipa"
+
+  - repo: StikDebug/StikDebug
+    slug: stikdebug
+    name: StikDebug
+    subtitle: On-device JIT enabler and debugger
+    category: developer
+    asset: "StikDebug-*.ipa"

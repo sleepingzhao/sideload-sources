@@ -46,6 +46,7 @@ livecontainer://sources?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsleepingzh
 | iSH | [ish-app/ish](https://github.com/ish-app/ish) | 开发 |
 | Yattee | [yattee/yattee](https://github.com/yattee/yattee) | 娱乐 |
 | Spotube | [KRTirtho/spotube](https://github.com/KRTirtho/spotube) | 娱乐 |
+| StikDebug | [StikDebug/StikDebug](https://github.com/StikDebug/StikDebug) | 开发 |
 
 ## 更新与安全策略
 
