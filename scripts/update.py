@@ -896,9 +896,10 @@ def main() -> int:
             message = f"{repo}: {exc}"
             alerts.append(message)
             print(f"  INTEGRITY ALERT: {exc}")
+            if previous_checksum:
+                checksums["apps"][repo] = previous_checksum
             if previous_checksum and existing:
                 apps.append(existing)
-                checksums["apps"][repo] = previous_checksum
                 print("  keeping last known good entry")
             continue
         except SkipApp as exc:
@@ -909,18 +910,20 @@ def main() -> int:
                 "keptPrevious": bool(previous_checksum and existing),
             }
             print(f"  skipped: {reason}")
+            if previous_checksum:
+                checksums["apps"][repo] = previous_checksum
             if previous_checksum and existing:
                 apps.append(existing)
-                checksums["apps"][repo] = previous_checksum
                 print("  keeping last known good entry")
             continue
         except Exception as exc:
             message = f"{repo}: {type(exc).__name__}: {exc}"
             errors.append(message)
             print(f"  ERROR: {type(exc).__name__}: {exc}")
+            if previous_checksum:
+                checksums["apps"][repo] = previous_checksum
             if previous_checksum and existing:
                 apps.append(existing)
-                checksums["apps"][repo] = previous_checksum
                 print("  keeping last known good entry")
             continue
 
