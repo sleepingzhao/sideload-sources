@@ -1,0 +1,120 @@
+# Whitelist for the source generator.
+#
+# Only official repositories are allowed here. For every app the generator
+# picks the newest stable GitHub release that ships a matching .ipa asset.
+# Releases marked as pre-release, or whose tag/title contains alpha, beta,
+# nightly, rc, preview, etc. are ignored, as are releases titled "DO NOT USE".
+#
+# Fields:
+#   repo      GitHub repository (required)
+#   slug      stable file name for the hosted icon (required, [a-z0-9-])
+#   name      display name override (defaults to Info.plist)
+#   developer developer name override (defaults to the repository owner)
+#   subtitle  short description shown in AltStore/SideStore
+#   category  developer | entertainment | games | lifestyle | other |
+#             photo-video | social | utilities
+#   asset     fnmatch pattern for the IPA asset (case-insensitive). Required
+#             when a release ships more than one IPA.
+#   icon      optional absolute URL to an official square app icon
+
+source:
+  name: Trusted iOS Sources
+  identifier: io.github.sleepingzhao.sideload-sources
+  subtitle: Official open-source iOS apps, verified releases
+  description: |
+    A curated source for AltStore, SideStore and LiveContainer. It only lists
+    official IPA releases published by each project's own GitHub repository.
+
+    No mirrors, re-signed builds, modified IPAs or pre-release versions.
+    Every IPA's SHA-256 is tracked in checksums.json; if a file changes under
+    an already published version, that app stops updating and the workflow
+    fails with an alert.
+  website: https://github.com/sleepingzhao/sideload-sources
+  tintColor: "#2563EB"
+
+apps:
+  - repo: SideStore/SideStore
+    slug: sidestore
+    name: SideStore
+    subtitle: AltStore fork that doesn't require AltServer
+    category: utilities
+    asset: SideStore.ipa
+
+  - repo: LiveContainer/LiveContainer
+    slug: livecontainer
+    name: LiveContainer
+    subtitle: Run iOS apps without installing them
+    category: utilities
+    asset: LiveContainer.ipa
+
+  - repo: xmz28/CarWithin
+    slug: carwithin
+    name: CarWithin
+    subtitle: CarPlay on iPhone, without extra hardware
+    category: utilities
+    asset: "CarWithin-*-unsigned.ipa"
+
+  - repo: utmapp/UTM
+    slug: utm
+    name: UTM
+    subtitle: Virtual machines for iOS
+    category: utilities
+    asset: UTM.ipa
+
+  - repo: XITRIX/iTorrent
+    slug: itorrent
+    name: iTorrent
+    subtitle: Torrent client for iOS 16+
+    category: utilities
+    asset: iTorrent.ipa
+
+  - repo: khcrysalis/Feather
+    slug: feather
+    name: Feather
+    developer: khcrysalis
+    subtitle: On-device IPA installer and signer
+    category: utilities
+    asset: Feather.ipa
+
+  - repo: rileytestut/Delta
+    slug: delta
+    name: Delta
+    subtitle: All-in-one classic game emulator
+    category: games
+    asset: "Delta_*.ipa"
+
+  - repo: Provenance-Emu/Provenance
+    slug: provenance
+    name: Provenance
+    subtitle: Multi-system emulator frontend
+    category: games
+    asset: "Provenance-*-iOS.ipa"
+
+  - repo: hrydgard/ppsspp
+    slug: ppsspp
+    name: PPSSPP
+    subtitle: PSP emulator for iOS
+    category: games
+    asset: "PPSSPP-iOS-*.ipa"
+
+  - repo: ish-app/ish
+    slug: ish
+    name: iSH
+    subtitle: Linux shell for iOS
+    category: developer
+    asset: iSH.ipa
+
+  - repo: yattee/yattee
+    slug: yattee
+    name: Yattee
+    subtitle: Privacy-oriented video player
+    category: entertainment
+    asset: "Yattee-*-iOS.ipa"
+
+  - repo: KRTirtho/spotube
+    slug: spotube
+    name: Spotube
+    developer: KRTirtho
+    subtitle: Open-source music streaming
+    category: entertainment
+    asset: "Spotube-*ios*.ipa"

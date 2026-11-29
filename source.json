@@ -1,0 +1,458 @@
+{
+  "name": "Trusted iOS Sources",
+  "identifier": "io.github.sleepingzhao.sideload-sources",
+  "subtitle": "Official open-source iOS apps, verified releases",
+  "description": "A curated source for AltStore, SideStore and LiveContainer. It only lists\nofficial IPA releases published by each project's own GitHub repository.\n\nNo mirrors, re-signed builds, modified IPAs or pre-release versions.\nEvery IPA's SHA-256 is tracked in checksums.json; if a file changes under\nan already published version, that app stops updating and the workflow\nfails with an alert.",
+  "iconURL": "https://raw.githubusercontent.com/sleepingzhao/sideload-sources/main/icons/source.png",
+  "website": "https://github.com/sleepingzhao/sideload-sources",
+  "tintColor": "#2563EB",
+  "apps": [
+    {
+      "name": "SideStore",
+      "bundleIdentifier": "com.SideStore.SideStore",
+      "developerName": "SideStore",
+      "subtitle": "AltStore fork that doesn't require AltServer",
+      "localizedDescription": "SideStore is a fork of AltStore that doesn't require an AltServer.",
+      "iconURL": "https://raw.githubusercontent.com/sleepingzhao/sideload-sources/main/icons/sidestore.png",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "0.6.3",
+          "buildVersion": "0603",
+          "date": "2026-05-05T03:59:02Z",
+          "localizedDescription": "# ⚠️**Please Reinstall With [iloader](https://iloader.app/)**⚠️\r\nIf you have updated to iOS 26.4+ and are receiving VPN errors.\r\n## What's Changed\r\n* Small fixes by @CelloSerenity in https://github.com/SideStore/SideStore/pull/1020\r\n* Fix expired Discord link in README.md by @Or3nges in https://github.com/SideStore/SideStore/pull/1101\r\n* Update error codes by @CelloSerenity in https://github.com/SideStore/SideStore/pull/1078\r\n* LocalDevVPN by @CelloSerenity in https://github.com/SideStore/SideStore/pull/1126\r\n* Sources: Update/Remove Sources from Trusted Sources by @CelloSerenity in https://github.com/SideStore/SideStore/pull/1131\r\n* Adds StikDebug AltSource by @CelloSerenity in https://github.com/SideStore/SideStore/pull/1137\r\n* Update pairing file help link in alert by @basketshoe in https://github.com/SideStore/SideStore/pull/1147\r\n* Authentication rework by @hugeBlack in https://github.com/SideStore/SideStore/pull/1151\r\n* Update Trusted Sources by @CelloSerenity in https://github.com/SideStore/SideStore/pull/1152\r\n* Update trustedapps.json by @CelloSerenity in https://github.com/SideStore/SideStore/pull/1153\r\n* Update Trusted Sources by @peroka-net in https://github.com/SideStore/SideStore/pull/1160\r\n* Feature: AppId customization during manual IPA install via \"My Apps\" screen by @mahee96 in https://github.com/SideStore/SideStore/pull/1158\r\n* Fix issues profile/afc and use main profile issue by @hugeBlack in https://github.com/SideStore/SideStore/pull/1183\r\n* feat: add Mona to Trusted Sources by @suprstarrd in https://github.com/SideStore/SideStore/pull/1210\r\n* Fix widget not working & Only run turn off data shortcut when minimuxer is not ready and below 26.4 by @hugeBlack in https://github.com/SideStore/SideStore/pull/1218\r\n* LC Source Update by @CelloSerenity in https://github.com/SideStore/SideStore/pull/1253\r\n\r\n## New Contributors\r\n* @Or3nges made their first contribution in https://github.com/SideStore/SideStore/pull/1101\r\n* @basketshoe made their first contribution in https://github.com/SideStore/SideStore/pull/1147\r\n* @peroka-net made their first contribution in https://github.com/SideStore/SideStore/pull/1160\r\n* @suprstarrd made their first contribution in https://github.com/SideStore/SideStore/pull/1210\r\n\r\n**Full Changelog**: https://github.com/SideStore/SideStore/compare/0.6.2...0.6.3",
+          "downloadURL": "https://github.com/SideStore/SideStore/releases/download/0.6.3/SideStore.ipa",
+          "size": 28632252,
+          "sha256": "d7f8fa2bfafcb7f976071410c695ccac7df613a220cd27a870b29ac010a0b0f4",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "SideStore uses the local network to find and communicate with your device."
+        }
+      }
+    },
+    {
+      "name": "LiveContainer",
+      "bundleIdentifier": "com.kdt.livecontainer",
+      "developerName": "LiveContainer",
+      "subtitle": "Run iOS apps without installing them",
+      "localizedDescription": "Run iOS apps without actually installing them!",
+      "iconURL": "https://raw.githubusercontent.com/sleepingzhao/sideload-sources/main/icons/livecontainer.png",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "3.8.0",
+          "buildVersion": "3.8.0",
+          "date": "2026-07-17T07:44:20Z",
+          "localizedDescription": "# ⚠️This build is OUTDATED. Please use [nightly version](https://github.com/LiveContainer/LiveContainer/releases/tag/nightly) instead.\r\n\r\n# LiveContainer 3.8.0\r\n\r\n> [!Warning]\r\n> The standalone version requires **SideStore 0.6.2+** or **AltStore 2.2.1+** for installation.\r\n> To install LiveContainer with built-in SideStore (`LiveContainer+SideStore.ipa`), please use [Impactor](https://github.com/khcrysalis/Impactor) or [iloader](https://github.com/nab138/iloader). See [our installation guide](https://livecontainer.github.io/docs/installation/lc_sidestore) for details.\r\n\r\n# New Features\r\n\r\n## Storage Management\r\n\r\n- Added a new storage management view with a breakdown of app bundles, containers, temporary files, app group data, tweaks, and other files. (Hidden apps' size is included in \"other\" section until unlocked)\r\n- Added per-app storage details, including app bundle size, container sizes, and last-used date.\r\n- Added actions to clean temporary files and caches, including guest app caches and LiveContainer's own caches.\r\n\r\n## Multiple LiveContainers\r\n- Added configurable launch priority for multiple LiveContainer instances, making shared-app shortcuts choose available instances in the order you prefer. (#1367)\r\n\r\n## Share to Apps in LiveContainer\r\nAdded a share extension to LiveContainer. When you share a URL or a file from iOS's share sheet, LiveContainer will ask which app you would like to open the URL/file in, so the old share to LiveContainer shortcut method is no longer needed. When an ipa file is shared in this way, LiveContainer will ask if you want to install it in LiveContainer or in the built-in SideStore (if installed) (#1357)\r\n\r\n## Multitasking\r\n\r\n- Added per-app multitask preferences. Each app can now follow the global setting, always launch in multitask mode, or avoid multitask mode. (#1208)\r\n- Improved multitask dock behavior: the dock can be made smaller, hidden more cleanly, and has improved padding. (#1228, #1250)\r\n- Added more multitask window animations and improved native-window scene handling.\r\n- URL schemes and `open-url` payloads can be passed to already-running multitask apps and native windows.\r\n\r\n## JIT\r\n- Added StosDebug support as a JIT enabler.\r\n\r\n## TweakLoader\r\nYou can now disable tweaks in the \"Tweaks\" page in LiveContainer's UI. by @SAOMDVN\r\n\r\n# Improvements\r\n- Added support for manually setting a container's IDFV. (#1194)\r\n- IDFV spoofing works even when Tweakloader is not loaded.\r\n- Reworked signing logic for tweaks and app installation, with multithreaded signing support.\r\n- Download alerts now block tab switching while a download is in progress.\r\n- Crash reports are shown in a sheet instead of a large alert for better performance on newer iOS versions.\r\n- Add a \"Clear Notification\" button (#1388)\r\n- Added some popular NSBonjourServices keys so apps can discover AirPlay devices and remote pairing pairable hosts in the local network. (#1417)\r\n\r\n# Bug Fixes\r\n\r\n- Fixed `livecontainer://open-url` dropping the deep link when launching an app from a cold start. (#1339)\r\n- Fixed the Add to Home Screen menu failing or behaving incorrectly by replacing the SwiftUI context menu implementation. (#1209)\r\n- Fixed a crash when opening Container Preferences if the app did not contain an `en.lproj` path. (#1239)\r\n- Fixed apps and AltStore sources not being searchable in some cases. (#1365, #1368)\r\n- Fixed converting a shared app back to private after aborting an install with the same bundle identifier, which could leave stale container state behind. (#1347)\r\n- Fixed shortcuts and JIT flows getting stuck on a busy LiveContainer instance instead of using another available instance. (#1386)\r\n- Fixed file picker not workings for some apps because Tweakloader is not loaded after enabling \"Hide LiveContainer from dyld API\". (#1430)\r\n- Fixed several app launch compatibility issues on iOS 26.5 beta, and some multitask/JIT app launches. (#1300, #1310, #1329)\r\n- Fixed multitask keyboard focus issues on iOS 17.4+, including cases where the keyboard would not appear, Passwords would immediately close, or video playback would freeze in multitask mode. (#1402, #844, #870)\r\n- Added support for iOS 27 developer beta. (#1394, #1417, #1416)\r\n- Fix background downloads in multitask apps (choosing \"Keep App Extensions (Register App ID for Each Extension)\" is required). (#1415)\r\n\r\n# Localization\r\n\r\n- Updated translations. Added Spanish translation by @Deci8BelioS\r\n\r\n# Credits\r\n\r\nThanks to everyone who contributed code, fixes, testing, and reports for this release, including @boa-z, @ruri1208, @Project516, @yazdipour, @stossy11, and @SAOMDVN.\r\n\r\nGreat thanks to everyone who helped translate LiveContainer.",
+          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/3.8.0/LiveContainer.ipa",
+          "size": 4707271,
+          "sha256": "b6fea95e30083382e29ffef88fa1aaa40b5069e1112e5307d490dab04648bba6",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.developer.healthkit",
+          "com.apple.developer.healthkit.access",
+          "com.apple.developer.healthkit.background-delivery",
+          "com.apple.developer.kernel.increased-memory-limit",
+          "com.apple.security.application-groups",
+          "get-task-allow",
+          "keychain-access-groups"
+        ],
+        "privacy": {
+          "NFCReaderUsageDescription": "The guest app is requesting for this permission.",
+          "NSAppleMusicUsageDescription": "The guest app is requesting for this permission.",
+          "NSBluetoothAlwaysUsageDescription": "The guest app is requesting for this permission.",
+          "NSBluetoothPeripheralUsageDescription": "The guest app is requesting for this permission.",
+          "NSCalendarsFullAccessUsageDescription": "The guest app is requesting for this permission.",
+          "NSCalendarsWriteOnlyAccessUsageDescription": "The guest app is requesting for this permission.",
+          "NSCameraUsageDescription": "The guest app is requesting for this permission.",
+          "NSContactsUsageDescription": "The guest app is requesting for this permission.",
+          "NSFaceIDUsageDescription": "The guest app is requesting for this permission.",
+          "NSFallDetectionUsageDescription": "The guest app is requesting for this permission.",
+          "NSGKFriendListUsageDescription": "The guest app is requesting for this permission.",
+          "NSHealthClinicalHealthRecordsShareUsageDescription": "The guest app is requesting for this permission.",
+          "NSHealthShareUsageDescription": "The guest app is requesting for this permission.",
+          "NSHealthUpdateUsageDescription": "The guest app is requesting for this permission.",
+          "NSHomeKitUsageDescription": "The guest app is requesting for this permission.",
+          "NSIdentityUsageDescription": "The guest app is requesting for this permission.",
+          "NSLocalNetworkUsageDescription": "The guest app is requesting for this permission.",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "The guest app is requesting for this permission.",
+          "NSLocationUsageDescription": "The guest app is requesting for this permission.",
+          "NSLocationWhenInUseUsageDescription": "The guest app is requesting for this permission.",
+          "NSMicrophoneUsageDescription": "The guest app is requesting for this permission.",
+          "NSMotionUsageDescription": "The guest app is requesting for this permission.",
+          "NSNearbyInteractionAllowOnceUsageDescription": "The guest app is requesting for this permission.",
+          "NSNearbyInteractionUsageDescription": "The guest app is requesting for this permission.",
+          "NSPhotoLibraryAddUsageDescription": "The guest app is requesting for this permission.",
+          "NSPhotoLibraryUsageDescription": "The guest app is requesting for this permission.",
+          "NSRemindersFullAccessUsageDescription": "The guest app is requesting for this permission.",
+          "NSSensorKitUsageDescription": "The guest app is requesting for this permission.",
+          "NSSiriUsageDescription": "The guest app is requesting for this permission.",
+          "NSSpeechRecognitionUsageDescription": "The guest app is requesting for this permission.",
+          "NSUserTrackingUsageDescription": "The guest app is requesting for this permission."
+        }
+      }
+    },
+    {
+      "name": "CarWithin",
+      "bundleIdentifier": "com.hanlinzhou.SameDeviceCarPlayPoC",
+      "developerName": "xmz28",
+      "subtitle": "CarPlay on iPhone, without extra hardware",
+      "localizedDescription": "在 iPhone 上直接运行和操作 CarPlay，支持浏览器投屏、无线 CarLife 和兼容仪表。",
+      "iconURL": "https://raw.githubusercontent.com/sleepingzhao/sideload-sources/main/icons/carwithin.png",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.0.6",
+          "buildVersion": "18",
+          "date": "2026-11-27T09:36:33Z",
+          "localizedDescription": "# CarWithin 1.0.6（18）\n\n- 新增支持首驱 480×208 仪表投屏。\n- 新增极核 AE4i Pro+ 入口；改进春风协商、重试与编码恢复。\n- 扩展可选 BMS 电池卡片与多品牌接入。\n- 新增多车型仪表方案，完善连接诊断。\n\n首驱成功反馈仅覆盖测试仪表。其他新增仪表、BMS 板型和实验功能仍需硬件验收。\n\n## 安装与更新\n\n下载 `CarWithin-1.0.6-unsigned.ipa`，使用自己的签名方式安装。重签沿用此前安装版本的最终 Bundle ID 与兼容签名身份；不要默认卸载旧版。最低 iOS/iPadOS 16.0，旧系统运行仍需验证。\n\n附件包括未签名 IPA、对应源码、ios-update.json 与 SHA256SUMS。公开包 Bundle ID 为 `com.hanlinzhou.SameDeviceCarPlayPoC`；维护者手机审核包使用 `com.xmz28.SameDeviceCarPlayPoC`。\n\n---\n\n## English\n\nAdded support for Shouqu 480×208 instrument projection. This release also adds ZEEHO AE4i Pro+, improves CFMOTO negotiation and recovery, expands optional BMS support, and adds motorcycle instrument profiles and diagnostics.\n\nThe Shouqu report covers the tested instrument only. Other new hardware and experimental profiles require validation. Download the unsigned IPA and sign it yourself, keeping your existing final Bundle ID and a compatible signing identity when updating. Minimum deployment target: iOS/iPadOS 16.0.",
+          "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.0.6/CarWithin-1.0.6-unsigned.ipa",
+          "size": 3963169,
+          "sha256": "3a8c11b4d414301d1ee94e2e6562d7adb0791adc3ac5d749a430ab315299a555",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSBluetoothAlwaysUsageDescription": "CarWithin 使用蓝牙连接 CarPlay 设备、配对所选九号车辆并开启仪表导航，以及读取已选 ANT BMS 的电池状态。",
+          "NSLocalNetworkUsageDescription": "CarWithin 需要访问本地网络，以接收 CarPlay 音视频，并在你选择时把画面或声音发送给局域网接收设备。",
+          "NSLocationWhenInUseUsageDescription": "CarWithin 仅使用定位权限读取当前 Wi-Fi 名称，不会收集位置坐标。",
+          "NSMicrophoneUsageDescription": "CarWithin 需要使用麦克风，将 Siri 和通话语音传回 iPhone。",
+          "NSPhotoLibraryAddUsageDescription": "仅在你选择保存收款码时，将图片添加到相册，不读取相册内容。"
+        }
+      }
+    },
+    {
+      "name": "UTM",
+      "bundleIdentifier": "com.utmapp.UTM",
+      "developerName": "utmapp",
+      "subtitle": "Virtual machines for iOS",
+      "localizedDescription": "Virtual machines for iOS and macOS",
+      "iconURL": "https://raw.githubusercontent.com/sleepingzhao/sideload-sources/main/icons/utm.png",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "5.0.9",
+          "buildVersion": "132",
+          "date": "2026-11-18T09:03:04Z",
+          "localizedDescription": "## Highlights\n* (macOS) **DirectX graphics support for Windows**: Modern accelerated graphics for Windows 11 is now available on UTM for the first time. The driver is still experimental and games compatibility is currently limited.\n* **Vulkan 1.3 graphics support for Linux**: Vulkan 1.3 is now supported on Linux guests with VirtIO Venus drivers in Mesa. Additionally, OpenGL 4.1 is supported with the new Apple Core OpenGL backend (macOS only).\n* **Snapshots**: Save your VM at any point and go back to it later from the new Snapshots tab. Works with QEMU VMs on macOS and iOS 26, and with Apple Virtualization VMs on macOS 27.\n* (macOS) **Apple Virtualization on macOS 27**: Pass USB devices through to your VM, turn on Secure Boot for Linux, run a VM without saving changes, and let VMs talk to each other with new networking modes.\n* (macOS) **Smoother displays**: VMs now follow your display's refresh rate, so motion is fluid at up to 120 Hz on ProMotion displays.\n* **More reliable USB**: Fast external SSDs can now be shared with a VM, and disconnecting a drive no longer freezes UTM. On macOS, drives are safely unmounted before they are handed to a VM.\n* (iOS) **Better touch controls**: Gestures respond immediately, with new middle-click and right-drag actions and a new drag-to-scroll touch mode.\n* (iOS) **iPhone Duo**: Fold your iPhone Duo like a laptop, and the bottom half becomes a keyboard or touchpad for your VM.\n\n## Notes\n* Suspended VMs may not resume correctly after updating. We recommend shutting down all VMs before you update UTM.\n* The minimum supported versions are now macOS 12 and iOS 15.\n* (macOS) Check out [UTM Games Database](https://db.getutm.app/) to see and report game compatibility for the experimental 3D driver. Re-install the Windows guest tools to get the latest driver.\n* We now have a [development blog](https://blog.getutm.app)! Follow us for in-depth technical deep dives such as how we brought DirectX to QEMU.\n* (macOS) To use the new graphics driver for Windows 11, we recommend a fresh install because the driver is still experimental and its use could lead to instability in the system. During the install of the guest tools, you will be prompted to select the experimental graphics driver. If you wish to install the new driver on a system that already is running the older display only driver, you need to run the uninstall script provided on the guest tools install ISO first.\n* (macOS) Apple CoreGL backend does not support Vulkan or DirectX.\n* Linux desktop rendering in Vulkan does not work due to lack of support for indirect draws for geometry shaders. Please configure your guest to use the older VirGL Gallium driver.\n* SCSI drives on ARM64 virtual machines now use a VirtIO SCSI controller. A VM with a SCSI drive that was suspended, or has a snapshot with saved state, from an earlier version cannot resume it: delete the saved state and start the VM again.\n\n## Changes (v5.0.9)\n* (macOS 14) Display: Reverted the fix for VM windows being limited to 60 fps on ProMotion displays, because it could crash a VM at startup (#8204) and blurred Retina mode (#8191). VM windows still run at 120 Hz on a ProMotion display, unless a slower external display is the main display (added 2026-11-18)\n* Fixed Windows games hanging at startup while compiling shaders, in-game videos stalling after the first frame, and a failed 3D command resetting the guest's display (#7984)\n* Fixed X11 apps under Xwayland not displaying with Vulkan on Linux\n* Updated the virglrenderer, MoltenVK and DXMT graphics backends\n* Security: Fixed memory corruption issues that could allow a malicious guest to gain sandboxed code execution in the isolated rendering process (thanks Xusheng Li at Vector 35 Inc)\n* Home: VM notes now render Markdown (#3547) (thanks @pingu-the-penguin)\n* Home: Fixed the confirmation for Clone, Stop or Move not appearing the second time it was requested for the same VM (thanks @ianplusplus)\n* Home: Fixed the screenshot in the VM details being covered by a flat color on iOS 26, macOS 26 and visionOS 26\n* Home: The size shown in the VM details now updates after the settings are closed (#7923)\n* Home: A VM on an external drive that is listed as unavailable now stays available after its .utm is opened again (#7762)\n* Home: Fixed one unreadable saved entry making every VM lose its saved location, window state and external drives\n* Config: SCSI drives on ARM64 virtual machines now use a VirtIO SCSI controller, so guests without an LSI driver such as Rocky Linux and RHEL can see them (#7712)\n* Config: Fixed PowerPC VMs created with the default settings failing to start because of too many CPU cores\n* Config: Fixed the default devices of the Heathrow PowerMac (g3beige) machine keeping the VM from starting (#7803)\n* Config: Fixed the default configuration of the Sam460ex machine failing to start (#7603)\n* Config: Fixed new PowerPC VMs such as pseries defaulting to a network card that the machine rejects (#7592)\n* Config: Fixed saving a VM failing after adding a TPM on RISC-V and LoongArch\n* Config: Fixed a crash opening the terminal window of a VM whose configuration has no terminal settings\n* Config: Fixed the host port of port forwards being replaced by the guest port when migrating a UTM 3 configuration\n* QEMU: Guests with a VirtIO GPU now use the host display's refresh rate instead of always 75 Hz (#7820) (thanks @dragoshont)\n* QEMU: Fixed saving a VM state that takes longer than 10 seconds being reported as \"Timed out waiting for RPC\" (#8052)\n* QEMU: Fixed networking and the guest agent stalling once QEMU holds about a thousand open files, such as with a busy shared directory or 3D acceleration (#7624)\n* QEMU: Fixed the display modes missing from the Monitors control panel of Mac OS guests on the mac99 machine (thanks @giovariot)\n* QEMU: Fixed sound in Mac OS 9 and a hang at startup in its sound driver (#8033)\n* QEMU: Fixed Mac OS 9 restarting to a black screen (#7999)\n* QEMU: Fixed sound crackling and dropping out while the host is busy\n* QEMU: Fixed Windows showing \"Display output is not active.\" for several seconds on every boot with GPU acceleration\n* QEMU: Fixed wrong colors in Windows programs that run in exclusive fullscreen with a 10-bit display format\n* QEMU: Fixed a newly created VM not writing its debug log until UTM was restarted\n* SPICE: Fixed sound staying silent until UTM was restarted after the guest stopped playing audio (#8148)\n* CocoaSpice: Fixed a VM restored from a saved state showing a black screen until the guest draws again (#8050)\n* CocoaSpice: Fixed a crash when a VM's screenshot was redrawn after the guest changed resolution or the VM stopped (#7745)\n* Guest Agent: Fixed a guest being able to crash UTM through the guest agent port (#7684)\n* USB: Fixed sharing 10 Gbps (USB 3.2 Gen 2) devices such as external SSDs and NVMe enclosures (#7530) (thanks @giovariot)\n* USB: Fixed UTM freezing when a USB 3 drive is disconnected from a running VM (#5851)\n* USB: Fixed USB audio devices playing slowly and stuttering (#8028) (thanks @gitwillsky)\n* Downloader: Fixed the guest tools never updating after the first download when UTM runs in a language other than English (#7978)\n* Downloader: VMs downloaded from a link now show the same warning about custom QEMU arguments as imported VMs (#7733)\n* Downloader: Fixed some ZIP files importing as an empty VM\n* Shortcuts: Fixed \"Pause Virtual Machine\" with Save State not saving the state\n* Localization: Updated Chinese (Hong Kong, Simplified) (thanks @changanmoon)\n* (iOS 15) Fixed a crash on launch\n* (iOS) Fixed the state saved by \"Auto save on background\" being lost when iOS ends UTM (#8051)\n* (iOS) Home: Fixed a crash when selecting a VM whose configuration failed to load\n* (iOS) Home: Fixed the settings closing right away when editing a VM while the list is in edit mode (#7939)\n* (iOS SE) QEMU: Fixed wrong results from vector comparisons in guests (#7722)\n* (macOS) Fixed a VM never starting, and blocking every later start, when it is started while UTM is hidden (#4091, #7988)\n* (macOS) Fixed D3DMetal being selected on Apple Silicon Macs running macOS 27 without Rosetta (#8002) (thanks @pingu-the-penguin)\n* (macOS) Fixed Windows 3D acceleration on Intel Macs by no longer selecting D3DMetal there (#8040) (thanks @nightness)\n* (macOS) Updated the D3DMetal graphics backend with fixes for corrupted geometry and GPU hangs in games\n* (macOS 12) Fixed the Virtual Machine menu having no title in the menu bar (#8117)\n* (macOS 14) ~~Display: Fixed VM windows being limited to 60 fps on ProMotion displays when connected to an external display (thanks @dragoshont)~~\n* (macOS) Display: Holding a key now repeats it in guests that use a PS/2 keyboard, such as DOS and Windows 98 (#7766)\n* (macOS) Display: Fixed clicks from automation, accessibility tools and touch displays landing at the previous pointer position\n* (macOS) Toolbar: The USB, drives, shared folder, windows and keyboard shortcut menus now open under their button instead of at the pointer\n* (macOS 12) Wizard: Fixed the summary page renaming the library window to \"Summary\"\n* (macOS) Wizard: Going back to the hardware page no longer discards the machine, memory, cores and storage that were chosen\n* (macOS 26) Settings: Fixed the Input pane being cut off at both edges of the settings window (#7990, #8022)\n* (macOS) Settings: Fixed the Display and Input panes of a VM being cut off in languages with long labels (#7782)\n* (macOS) Settings: Fixed number fields with steppers not lining up with the rest of the form (#7702)\n* (macOS) Settings: Fixed a click not selecting a port forward (#7600)\n* (macOS) Settings: Fixed a crash in the keyboard shortcut editor after deleting a shortcut (thanks @namoen0301)\n* (macOS) QEMU: Better performance and steadier sound for x86_64 guests on Intel Macs, with new \"Interrupt remapping\" and \"Lock guest memory\" options under QEMU → Tweaks that are on by default (#8046) (thanks @nightness)\n* (macOS) QEMU: Fixed GPU-accelerated VMs crashing at startup on Intel Macs (#8036)\n* (macOS) QEMU: Fixed multi-core VMs hanging after the guest reboots (#8009)\n* (macOS) QEMU: Fixed Windows VMs crashing on reboot or shutdown with the 3D graphics driver (#7981)\n* (macOS) SPICE: Fixed a crash while sharing the clipboard with the guest (#8106)\n* (macOS) USB: A drive's volumes are now unmounted before it is connected to a VM, which avoids the \"Disk Not Ejected Properly\" warning (#5650) (thanks @giovariot)\n* (macOS) USB: A device set to \"Auto connect on start\" is now connected again when it is plugged back in while the VM runs (thanks @giovariot)\n* (macOS) AVF: Fixed Linux guests having no sound output (#8105)\n* (macOS) AVF: Clones now get new MAC addresses when \"Regenerate MAC addresses on clone\" is on (#7895)\n* (macOS) AVF: Say that the disk is full when a macOS install fails because the Mac ran out of space (#7958)\n* (macOS) AVF: Side mouse buttons are no longer sent to Linux guests as a middle click (#7739)\n* (macOS) AVF: Fixed a crash when taking a screenshot of a VM window with no size (#7650)\n* (macOS) Scripting: New `capture screen` and `install guest tools` commands, a `file` property for the location of a VM, and `start … environment` to pass environment variables to QEMU, also as `utmctl start --env` (#5341, #6933)\n* (macOS) Scripting: More QEMU options and the sound devices can be set in the configuration, and `guest size` now grows an existing drive\n* (macOS) Scripting: The input commands and `capture screen` now work with Apple VMs, and a macOS VM can be created and installed without supplying an IPSW\n* (macOS) Scripting: `get configuration` now returns the `source` of each drive (#7743)\n* (macOS) Scripting: Suspending with save state now leaves the VM running when its state can't be saved, instead of leaving it paused (#7934)\n* (macOS) Scripting: Fixed scripting and utmctl finding no VMs when UTM is launched hidden without its main window (#7949)\n* (macOS) Scripting: Fixed a removable drive set from a script on an Apple VM failing on the first start (#8129)\n* (macOS) Scripting: Fixed `protocol:TCP` being rejected in a port forward\n* (macOS) Scripting: A failed `update configuration` or `duplicate` no longer leaves its unsaved changes behind\n* (macOS) utmctl: Commands now exit with a failure status when they fail (#7933)\n* (macOS) utmctl: `exec` now waits for the guest process to finish and returns its exit status (#7932)\n* (macOS) utmctl: Removed the `attach` command and `start --attach`, which never worked (#7987)\n\n## Changes (v5.0.8)\n* Fixed several changes listed for v5.0.7 being left out of that build by mistake.\n* (macOS) Fixed Windows 3D acceleration on Apple Silicon Macs without Rosetta by falling back to DXMT\n* (macOS) QEMU: Fixed Windows installs from the USB CD drive stalling repeatedly, which made them much slower in v5.0.7 (#7970)\n\n## Changes (v5.0.7)\n* Updated the virglrenderer, MoltenVK and DXMT graphics backends with fixes for Windows 3D acceleration\n* ~~QEMU: Windows guests now use the host display's refresh rate instead of always 60 Hz, which also fixes 3D acceleration failing on displays faster than 125 Hz (#7820)~~ This was dropped and will be included in the next update.\n* QEMU: Fixed VirtIO GPU stalls that hung Windows at shutdown, stalled 3D benchmarks on Linux, and could leave the Windows 3D driver without a display\n* Snapshots: Fixed saving and restoring the state of VMs with compressed disks (#7916)\n* Localization: Updated Chinese (Hong Kong, Simplified) (thanks @changanmoon)\n* (iOS 27.1) Support for iPhone Duo: the VM toolbar sits in the outer display's camera strip, and a new laptop mode turns the bottom half of the folded screen into a keyboard or touchpad\n* (macOS) Fixed headless VMs keeping the Mac from sleeping after they were paused or stopped\n* (macOS) Closing a VM window or quitting UTM while a VM runs now confirms with \"Close\" or \"Quit\" instead of \"OK\"\n* (macOS) Fixed shaders using instancing or integer vertex attributes drawing incorrectly with the Apple Core OpenGL backend (#7944)\n* (macOS) Updated the D3DMetal graphics backend with fixes for DirectX 12\n* (macOS) Display: The option to use the area beside the camera housing in full screen is now available on macOS 12 and later (#6183)\n* (macOS) Wizard: Fixed the Name field's focus ring being clipped on the summary page (thanks @dnicolson)\n* (macOS 15) QEMU: Better performance on Apple Silicon with the Hypervisor.framework built-in interrupt controller\n* (macOS) Scripting: Force stopping a paused VM is now allowed\n* (macOS 27) AVF: Explain when a USB device such as a webcam or phone can't be passed through, instead of showing \"VZErrorDomain error -6\" (#7914)\n* (macOS) Guest Agent: Fixed an issue where clipboard sharing fails upon suspend-resume in macOS guests (you need to re-install the latest guest tools) (#7717)\n\n## Changes (v5.0.6)\n* Raised the minimum supported versions to macOS 12 and iOS 15 (#7758)\n* Updated the DXMT and MoltenVK graphics backends\n* Updated the KosmicKrisp Vulkan driver, which now requires macOS 26 or iOS 26\n* Home: The welcome screen now offers to open an existing VM instead of linking to the gallery\n* Snapshots: New Snapshots tab to save, overwrite, restore, rename and delete snapshots of QEMU and Apple VMs. Requires iOS 26 on iOS and macOS 27 for Apple VMs (#5484)\n* Settings: Custom QEMU arguments moved to their own page, and the full command line is shown as read-only text that can be copied (#489, #7604)\n* SPICE: Fixed microphone audio quality (#7751)\n* SPICE: Fixed display and input freezing when audio playback hangs under memory pressure (thanks @evan314159)\n* CocoaSpice: Fixed typing into the built-in serial terminal (#7814)\n* Terminal: Updated SwiftTerm with a new Metal renderer, and only web links printed by the guest can be opened\n* Localization: Updated Chinese (Hong Kong, Simplified) (thanks @changanmoon)\n* (iOS) Fixed the VM toolbar and external display on iOS 26 and iOS 27\n* (iOS 26) Reclaim Space, Compress, Resize and converting imported drives to qcow2 are now available on iOS (#4774)\n* (iOS 27) Confirm before closing the window of a running VM on iPad\n* (iOS) Display: Long press and pan gestures respond immediately, touches at the screen edges reach the guest, new middle click and right/middle drag actions, and a new \"Touch mode (drag to scroll)\" (#4738)\n* (iOS) Display: Redesigned the keyboard accessory bar to match the iOS 26 keyboard\n* (iOS) Input: Game controller Options and Home buttons can now be mapped\n* (iOS) Settings: Fixed selecting the KosmicKrisp Vulkan driver\n* (macOS) VoiceOver now announces file browse fields by their name (thanks @lprazdnik)\n* (macOS) Terminal: Added a find bar (Cmd-F)\n* (macOS 27) Display: New option to use the area beside the camera housing in full screen (#6183)\n* (macOS 27) Display: Hot Corners are turned off while a VM is in full screen\n* (macOS) Settings: Improved the notes field\n* (macOS 26) Settings: The \"New…\" device menu now matches the sidebar\n* (macOS) AVF: Sound input and output can be enabled separately, so \"Output Only\" no longer switches Bluetooth headphones to headset mode (#7875)\n* (macOS 26) AVF: New \"Shared Network (VM to VM)\" and \"Host Only\" networking modes (#6975, #7480) (thanks @lovon-spec)\n* (macOS 27) AVF: USB passthrough, also available from scripting and utmctl (#3778, #7777)\n* (macOS 27) AVF: Run without saving changes (#4201, #7326)\n* (macOS 27) AVF: Secure Boot option for UEFI guests (#7874)\n* (macOS) Scripting: Snapshots are now scriptable objects, and utmctl gains `snapshot` and `discard-state` commands\n* (macOS) Scripting: Create and install macOS VMs on the Apple backend (#6092) (thanks @meisenbarth)\n* (macOS 27) Scripting: Set up the user account, automatic login and Remote Login of a new macOS VM on first boot (#7757)\n* (macOS) Scripting: Fixed shared directories set with `update registry` failing to open on Apple VMs (thanks @atkinsam)\n* (macOS) Scripting: Fixed a crash when starting a VM after removing its displays with `update configuration` (#7882)\n\n## Changes (v5.0.5)\n* ~~Reverted minimum version requirement imposed by v5.0.4: once again we support versions down to macOS 11.3 and iOS 14.0. However, DirectX support is still limited to macOS 13.0 and iOS 16.0.~~\n* Localization: Updated Chinese (Hong Kong, Simplified) (thanks @changanmoon)\n* Config: For ARM64 configs, GICv3 is now selected by default. Previously this was only the case for > 8 vCPUs. This improves performance for higher vCPU counts < 8.\n* Downloader: Path traversal and symlink checks added when unpacking downloaded ZIP files\n* Wizard: scaling is now default to \"nearest\" when a \"classic\" computer emulation is created in the wizard and \"linear\" otherwise. Previously it was \"nearest\" for all configurations which led to poor scaling filter for anything with higher resolutions.\n* (iOS) Support DirectX 11 with DXMT. Note that due to older iOS version (which supports TrollStore + Hypervisor), compatibility of DirectX titles is worse than macOS.\n* (iOS) QEMU: Fixed MMIO BAR bug which prevented large hostmem window from working\n* (iOS) Config: Improved RAM limit detection\n* (macOS) DirectX 12 is now supported with D3DMetal backend (when available). You must (re)install the latest UTM guest tools experimental 3D graphics driver.\n* (macOS) Support holding down Caps Lock key when input capture is enabled (#7840) (thanks @lprazdnik)\n* (macOS) Settings: new options to gracefully power down all running VMs on exit (#7829) (thanks @vectorseven)\n* (macOS) Settings: support Cmd<->Opt swapping (#7837) (thanks @lprazdnik)\n* (macOS) Scripting: add snapshots commands to scripting interface (#7832) (thanks @naveenrajm7)\n* (macOS) AVF: Better error message when macOS guest version is too high (#7806) (thanks @sigitkusuma)\n\n## Changes (v5.0.4)\n* (macOS) Added support for Neptune backend in virglrenderer for DirectX support\n* Localization: Updated German (thanks @Benjamin123-tech)\n* Scripting: new reload config and VLAN commands (#7710, #7711) (thanks @GregOriol)\n* SPICE: Fixed various bugs in renderer that leads to performance and tearing issues\n* SPICE: Fixed a memory leak that could result in large amount of memory use by UTM\n* Updated USB icon (#7718) (thanks @tan9)\n* Fixed crash in UTMRegistry and memory leak in AVF installer (#7701) (thanks @Casey)\n\n## Changes (v5.0.3)\n* Fixed regression in GRUB rendering time due to new graphics backend\n* Fixed Vulkan issues on latest Wayland\n* Localization: Updated Chinese (Hong Kong, Simplified) (thanks @changanmoon)\n* Home: Confirm delete when using swipe left (#3086)\n* Home: Prevent duplicate VMs from appearing (#7533) (thanks @DevSecTim)\n* AVF: Fixed CPU spike and mic loss due to two audio devices (thanks @matapo)\n* Scripting: Added ability to get IP address from AVF machines (#7643) (thanks @hellcastter)\n* Scripting: Fixed \"update registry\" for AVM backend (#7664) (thanks @EkkoG)\n* Scripting: Improve USB device matching logic (thanks @TronickDev)\n\n## Changes (v5.0.2)\n* Environment variables are now logged when debug log is enabled\n* Fixed a regression in GL acceleration where desktop might not render correctly (#7626)\n* Added geometry shaders support to MoltenVK to enable DXVK (thanks @Anducalliew433) (#7575)\n* (iOS) Fixed an issue where EAGL backend boots into a black screen (#7587)\n* (iOS) Fixed a crash on iOS 15 due to incompatible symbols (#7593)\n* (iOS) Fixed verbose logging for graphics backend\n* (iOS) Fixed a crash when GL is enabled due to missing support for glDrawElementsInstancedBaseVertex (#7596)\n* (macOS) Fixed an issue when after resizing a window if the guest outputs a different resolution size, the wrong texture resolution is used leading to misaligned cursor and warped graphics (#5781)\n* (macOS) Fixed an issue where the window resizes to 0x0 when native scaling is enabled\n\n## Changes (v5.0.1)\n* CocoaSpice: Reworked Metal renderer to be faster and have lower latency\n* Fixed an issue where a BIOS file with a comma in the filename will fail to load\n* Default FPS will now be the maximum refresh rate of the display on macOS and iPadOS (iPhone with ProMotion will still have 60Hz as the default rate but can be overridden to 120Hz through settings)\n* (macOS) Fixed issue causing `HV_UNSUPPORTED` on startup with Vulkan enabled (#7579)\n* (iOS) Fixed resolution issue on external displays (#6040)\n* (iOS) Pinch to zoom will turn off automatically updating zoom from the guest (until reset with the resize button)\n* (iOS) Fixed external display menu not updating\n* (iOS) Fixed incorrect scale on external displays and connecting an external display will now automatically scale to fit\n* (iOS) Fixed an issue where powering off the VM will show the home screen but not terminate UTM in the background\n\n## Changes (v5.0.0)\n* Add Venus support for Vulkan (#4551)\n* Add Apple Core OpenGL support for OpenGL 4.1 (#4285) (thanks @startergo)\n\n## Issues\nPlease check the full list on [Github](https://github.com/utmapp/UTM/issues) and help report any bug you find that is not listed.\n\n## Installation\n\n* [iOS](https://docs.getutm.app/installation/ios/)\n* [macOS](https://docs.getutm.app/installation/macos/)\n\n| File | Description | Installation | JIT | Hypervisor | USB |\n|------|------------|--------------|-----|-----------|-----|\n| UTM.deb | Jailbroken iOS version | Open in Cydia, dpkg, or Sileo | Yes | Yes(1) | Yes |\n| UTM.dmg | macOS version | Mounting and copying UTM.app to /Applications | Yes | Yes | Yes |\n| UTM.ipa | Non-jailbroken iOS version (sideloading) | AltStore, etc (see guide) | Yes(2) | No | No |\n| UTM-HV.ipa | Non-jailbroken iOS version (TrollStore) | TrollStore | Yes | Yes(1) | Yes |\n| UTM-SE.ipa | Non-jailbroken iOS version (sideloading) | AltStore, enterprise signing, etc | No | No | No |\n| UTM-Remote.ipa | Remote client | Any | No | No | No |\n\n1. Hypervisor on iOS requires an M1 iPad or newer.\n2. Enabling JIT may require a separate JIT enabler such as [Jitterbug][2] or Jitstreamer.\n\n### Verification (macOS)\n\nThe macOS release (`UTM.dmg`) is notarized by Apple. To verify the download, run `xcrun stapler validate UTM.dmg`. To verify the install, run `spctl -a -vv /Applications/UTM.app` and check that it is notarized and signed by `Turing Software, LLC (WDNLXAD4W8)`. This needs a network connection, so it cannot run from a sandbox that blocks outgoing connections.\n\n[1]: https://getutm.app/install/\n[2]: https://github.com/osy/Jitterbug",
+          "downloadURL": "https://github.com/utmapp/UTM/releases/download/v5.0.9-2/UTM.ipa",
+          "size": 150730029,
+          "sha256": "81a01267b5785e10e868e6ad8a471efa66e267fb8f189fd971c6511a48bcc0c5",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.developer.kernel.extended-virtual-addressing",
+          "com.apple.developer.kernel.increased-memory-limit",
+          "com.apple.private.hypervisor",
+          "com.apple.private.iokit.IOServiceSetAuthorizationID",
+          "com.apple.private.memorystatus",
+          "com.apple.security.exception.iokit-user-client-class",
+          "com.apple.system.diagnostics.iokit-properties",
+          "com.apple.vm.device-access",
+          "dynamic-codesigning",
+          "get-task-allow"
+        ],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "The virtual machine may access the local network. UTM may also use the network to communicate with local servers.",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "UTM requests location data periodically to ensure the system keeps the background process active. Location data will never leave the device.",
+          "NSLocationAlwaysUsageDescription": "UTM requests location data periodically to ensure the system keeps the background process active. Location data will never leave the device.",
+          "NSLocationWhenInUseUsageDescription": "UTM requests location data periodically to ensure the system keeps the background process active. Location data will never leave the device.",
+          "NSMicrophoneUsageDescription": "Permission is required for any virtual machine to record from the microphone."
+        }
+      }
+    },
+    {
+      "name": "iTorrent",
+      "bundleIdentifier": "com.xitrix.iTorrent2",
+      "developerName": "XITRIX",
+      "subtitle": "Torrent client for iOS 16+",
+      "localizedDescription": "Torrent client for iOS 16+",
+      "iconURL": "https://raw.githubusercontent.com/sleepingzhao/sideload-sources/main/icons/itorrent.png",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "2.2.0",
+          "buildVersion": "1",
+          "date": "2026-07-19T09:59:41Z",
+          "localizedDescription": "## What's new:\r\n* Meet the new built-in VLC player. Play compatible video and audio files directly in iTorrent, even while they are still downloading.\r\n* Enjoy Picture in Picture, playback speeds from 0.5x to 2x, audio and subtitle track selection, precise seeking, and system media controls.\r\n* Take playback to a bigger screen with AirPlay or a compatible player discovered on your local network.\r\n* Choose how pieces are downloaded with Sequential and First & Last priority modes, making it easier to start watching sooner.\r\n* Select and share multiple completed files or entire folders in one go.\r\n\r\n## Improvements:\r\n* Refreshed the interface for iOS 26, with Liquid Glass styling, cleaner dialogs, and more polished navigation.\r\n* Made torrent details smoother and easier to use, with clearer download-priority controls and private-torrent information.\r\n* Improved media previewing so iTorrent can offer the best available player for each file.\r\n* Updated the torrent and media engines for better compatibility, stability, and recovery from unexpected errors.\r\n* Expanded and refined translations across all supported languages.\r\n\r\n## Fixes:\r\n* Fixed cases where magnet links could be saved incorrectly.\r\n* Fixed a startup race condition that could interfere with launching the app or completing initial setup.\r\n* Fixed toolbars and navigation behaving incorrectly in iPad split-screen mode.\r\n* Fixed RSS downloads returning to the wrong screen.\r\n* Fixed torrent details sometimes getting stuck in a continuous update loop.\r\n* Fixed several playback, AirPlay, and local-device connection issues.\r\n\r\n**Full Changelog**: https://github.com/XITRIX/iTorrent/compare/v2.1.1-1...v2.2.0-1",
+          "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.2.0-1/iTorrent.ipa",
+          "size": 24288935,
+          "sha256": "50457a89299bd62836ca1eb1ae0a5adbe097454c58ce67605bbe6710c37193d7",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups",
+          "get-task-allow"
+        ],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "iTorrent uses the local network to discover playback devices and cast video on your network."
+        }
+      }
+    },
+    {
+      "name": "Feather",
+      "bundleIdentifier": "thewonderofyou.Feather",
+      "developerName": "khcrysalis",
+      "subtitle": "On-device IPA installer and signer",
+      "localizedDescription": "Free on-device iOS/iPadOS application manager/installer, using certificates part of the Apple Developer Program.",
+      "iconURL": "https://raw.githubusercontent.com/sleepingzhao/sideload-sources/main/icons/feather.png",
+      "category": "utilities",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "2.9.0",
+          "buildVersion": "1",
+          "date": "2026-07-05T02:11:53Z",
+          "localizedDescription": "Thank you for all your feedback and contributions!\r\n\r\n> [!TIP]\r\n> For `idevice` configuration, you can use [Impactor](https://github.com/claration/Impactor?tab=readme-ov-file#pairing-file) for easily retrieving a pairing file for installing!\r\n\r\n## What's Changed\r\n* Added tweak options in default signing options.\r\n* Added ability to search for identifier's in Library @ismailcarlik in https://github.com/claration/Feather/pull/652\r\n* Fixed issue in the file enumeration logic, by using the path property instead of method.\r\n* Fixed credit links.\r\n* Fixed duplicate repository in recommended repositories.\r\n\r\n## New Contributors\r\n* @xiangfeidexiaohuo made their first contribution in https://github.com/claration/Feather/pull/634\r\n* @osageling made their first contribution in https://github.com/claration/Feather/pull/642\r\n\r\n**Full Changelog**: https://github.com/claration/Feather/compare/v2.8.2...v2.9.0",
+          "downloadURL": "https://github.com/claration/feather/releases/download/v2.9.0/Feather.ipa",
+          "size": 14241853,
+          "sha256": "833c57d3c4bf4b4a9fe408be72e1c720cbb949f736a00286750f50e7915730ea",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "Delta",
+      "bundleIdentifier": "com.rileytestut.Delta",
+      "developerName": "rileytestut",
+      "subtitle": "All-in-one classic game emulator",
+      "localizedDescription": "Delta is an all-in-one classic video game emulator for non-jailbroken iOS devices.",
+      "iconURL": "https://raw.githubusercontent.com/sleepingzhao/sideload-sources/main/icons/delta.png",
+      "category": "games",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.6",
+          "buildVersion": "102",
+          "date": "2024-07-11T01:08:23Z",
+          "localizedDescription": "## New\r\n\r\nApp Icon\r\n* Brand new legally-compliant app icon (thanks Caroline Moore!)\r\n* Includes alternative app icons designed by community members:\r\n* \"Halogenide\" by Sebastiaan de With\r\n* \"Ketchup\" by Ben McCarthy\r\n* \"Microchip\" by Sean Fletcher\r\n\r\niPad Support\r\n* Play games full screen on iPad's beautiful display\r\n* Brand new controller skins designed specifically for iPad (thanks Caroline Moore!)\r\n* Supports multiple windows in Stage Manager and Split View\r\n* Automatically pauses games when switching windows (optional)\r\n\r\nHandoff\r\n* Seamlessly switch between iPhone and iPad\r\n* Continues playing exactly where you left off\r\n* Also supports Delta on Apple Silicon Macs via Mac App Store\r\n\r\nmelonDS 0.9.5\r\n* Improves DS game compatibility & performance\r\n* BIOS files are now optional!\r\n* Supports \"inserting\" GBA games into DS dual-slot\r\n* Increased Fast Forward speed to 3x (A15 processor or later)\r\n\r\nMenu Button Gestures\r\n* Use gestures while holding menu button to perform quick actions\r\n* Menu + Horizontal Swipe: Fast Forward\r\n* Menu + Any Button: Hold Button\r\n* Menu + Double-Tap: Quick Save\r\n* Menu + Long-Press: Quick Load\r\n\r\nExperimental Features\r\n* New section in Settings for features by third-party contributors\r\n* Features are WIP and should be used at user’s discretion\r\n* Available for Patrons on \"Beta Access\" tier or higher\r\n\r\nSave States\r\n* Sort save states by name\r\n* View all incompatible screenshots on a separate screen\r\n* Export save states to import into other emulators\r\n\r\n“Display Full Screen” AirPlay Setting\r\n* Control whether Delta shows games full screen on external displays\r\n* Disable to use multiple windows on external display with Stage Manager\r\n\r\nMisc.\r\n* Supports Game Mode on iOS 18+\r\n* Increased DS screen size for default edge-to-edge iPhone landscape skin\r\n\r\n## Fixed\r\n\r\n* Fixed exporting save file without file extension\r\n* Fixed interface rotating when playing WarioWare: Twisted!\r\n* Fixed Pokemon Black & White (2) freezing with C-Gear enabled",
+          "downloadURL": "https://github.com/rileytestut/Delta/releases/download/v1.6/Delta_1_6.ipa",
+          "size": 87734964,
+          "sha256": "2e41f24f617b2e73618b786efadfd9d27a9c9de119e6576caa4b51dd36c2d07e",
+          "minOSVersion": "14.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "get-task-allow"
+        ],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Delta uses the local network to communicate with AltServer and enable JIT.",
+          "NSMicrophoneUsageDescription": "Delta uses your microphone to emulate the Nintendo DS microphone.",
+          "NSPhotoLibraryUsageDescription": "Press \"OK\" to allow Delta to use images from your Photo Library as game artwork."
+        }
+      }
+    },
+    {
+      "name": "Provenance",
+      "bundleIdentifier": "org.provenance-emu.provenance",
+      "developerName": "Provenance-Emu",
+      "subtitle": "Multi-system emulator frontend",
+      "localizedDescription": "iOS & tvOS multi-emulator frontend, supporting various Atari, Bandai, NEC, Nintendo, Sega, SNK and Sony console systems… Get Started:  https://wiki.provenance-emu.com  |",
+      "iconURL": "https://raw.githubusercontent.com/sleepingzhao/sideload-sources/main/icons/provenance.png",
+      "category": "games",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "3.3.0",
+          "buildVersion": "2852",
+          "date": "2026-03-14T02:17:44Z",
+          "localizedDescription": "## What's New in 3.3.0\n\nThis is a big one. Four months of work since 3.2.1 covering iCloud sync, a completely revamped tvOS interface, video filters, and a ton of core and stability fixes.\n\n### ☁️ iCloud / CloudKit Sync\n- ROMs, save states, BIOS files, and artwork now sync across devices via iCloud\n- Real-time download progress indicators when loading cloud save states\n- Auto BIOS sync on game load when available in iCloud\n- ROM metadata syncs alongside files\n- Artwork syncs after library updates\n- CloudKit records management tab in Settings\n- iCloud upsell UI for new users with empty libraries\n- Sync queue pauses during emulation and resumes after\n\n### 📺 New tvOS UI (Default)\n- Completely redesigned tvOS interface now enabled by default\n- RetroWave-themed side menu with smooth animations\n- Save states browser accessible from the main UI with artwork and core name\n- \"View All\" saves section with per-system filtering\n- TopShelf v2: recent games and save states with artwork and timestamps\n- Cheats UI in the pause menu\n- Game \"More Info\" panel\n- Log viewer tab\n- Import status view in side menu\n- Search with persistent history\n- Dozens of focus, navigation, and theming fixes throughout\n\n### 🎨 Video Filters & Shaders\n- Unified filter pipeline works across native and RetroArch cores\n- GB and VHS filters improved\n- Filters accessible from the pause menu\n- RetroArch GLES 3D cores now supported (Vecx/GLiden, etc.)\n- Dolphin shader/filter support\n- PPSSPP filter support\n\n### 🎮 Core & Controller Fixes\n- **RetroArch**: Fixed player index mapping for MFi, PS4, and Xbox controllers; PS4 start/select fixed; 32x controls added; GameCube controller responder added\n- **Mupen64Plus**: Fixed PS4 start button; fixed tvOS scaling and placement; better save error messages\n- **Dolphin**: Fixed Vulkan landscape rendering\n- **GenPluGX**: Added CHD support; added wide-screen GameGear core\n- **PicoDrive**: Fixed crash on unload; fixed 32x controller mapping\n- **FCEUmm**: Fixed start/select button mapping\n- **Mednafen**: Fixed DualShock/DualSense pause/play button mapping\n- **GameBatte / TGDB Dual**: Fixed PSX/Xbox pause/select button mapping\n\n### 🐛 Bug Fixes & Stability\n- Fixed multiple app hangs from main-thread Realm access (moved to background)\n- Fixed crash in pause menu when closing core\n- Fixed potential crash if audio ring buffer init fails\n- Fixed crash in share/import extension\n- Fixed aspect ratio issues in Stella and some other cores\n- Fixed FPS label appearing in screenshots\n- Fixed artwork not refreshing in game library after sync\n- Fixed game importer re-queuing already-imported items\n- Fixed Realm contentless core crash\n- Fixed \"Continue\" carousel metadata mismatch\n- Skin selector refreshes orientation previews on rotation change\n- ManicSkin/DeltaSkin files can now be opened directly from Safari\n- iPad import status modal clipped layout fixed\n- DSP audio engine fixes\n\n### ⚡ Performance\n- Artwork loading significantly faster\n- Game library UI rendering optimizations (removed unnecessary Observable wrappers)\n- Async tab bar icon loading\n- CloudKit sync deduplication and repeat-lookup fixes\n- Game importer skips MD5 hashing for large non-BIOS files\n\n**Full Changelog**: https://github.com/Provenance-Emu/Provenance/compare/3.2.1...3.3.0",
+          "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/3.3.0/Provenance-3.3.0-iOS.ipa",
+          "size": 1076407494,
+          "sha256": "2aaf7fe05cbe86a5d8c5c012c4b87a688d68fd160f53cca1f486d2e7d0f70f8c",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "aps-environment",
+          "com.apple.developer.associated-domains",
+          "com.apple.developer.icloud-container-environment",
+          "com.apple.developer.icloud-container-identifiers",
+          "com.apple.developer.icloud-services",
+          "com.apple.developer.sustained-execution",
+          "com.apple.developer.ubiquity-container-identifiers",
+          "com.apple.developer.ubiquity-kvstore-identifier",
+          "com.apple.security.application-groups",
+          "get-task-allow",
+          "keychain-access-groups"
+        ],
+        "privacy": {
+          "NSBluetoothAlwaysUsageDescription": "Provenance uses Bluetooth to support game controllers.",
+          "NSCameraUsageDescription": "Used for album artwork.",
+          "NSFileProviderDomainUsageDescription": "Provenance uses file provider for loading ROMs.",
+          "NSLocalNetworkUsageDescription": "RetroArch needs access to Wi-Fi networks for enhanced emulated Wi-Fi network features.",
+          "NSLocationUsageDescription": "Some games may use location data to enhance emulated location gameplay features",
+          "NSLocationWhenInUseUsageDescription": "Some games may use location data to enhance emulated location gameplay features",
+          "NSMicrophoneUsageDescription": "Provenance uses the microphone for systems that support audio input (eg. Famicom, Nintendo DS, 3DS).",
+          "NSMotionUsageDescription": "Provenance uses your device's accelerometer and gyroscope to emulate the portable consoles' built-in accelerometer and gyroscope.",
+          "NSPhotoLibraryAddUsageDescription": "Provenance can set custom artworks from your photos or save screenshots to the Photo Library.",
+          "NSPhotoLibraryUsageDescription": "Provenance can set custom artworks from your photos or save screenshots to the Photo Library."
+        }
+      }
+    },
+    {
+      "name": "PPSSPP",
+      "bundleIdentifier": "org.ppsspp.ppsspp",
+      "developerName": "hrydgard",
+      "subtitle": "PSP emulator for iOS",
+      "localizedDescription": "A PSP emulator for Android, Windows, Mac, Linux and iOS, written in C++. Want to contribute? Join us on Discord at https://discord.gg/5NJB6dD or just send pull requests / issues.",
+      "iconURL": "https://raw.githubusercontent.com/sleepingzhao/sideload-sources/main/icons/ppsspp.png",
+      "category": "games",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.20.4",
+          "buildVersion": "1.20.4",
+          "date": "2026-05-16T12:35:08Z",
+          "localizedDescription": "PPSSPP is a cross-platform PSP emulator. Visit PPSSPP [official website](https://ppsspp.org) for a [full changelog](https://ppsspp.org/index.html#news) as well as the [downloads section](https://ppsspp.org/downloads.html) for other platforms.",
+          "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v1.20.4/PPSSPP-iOS-v1.20.4.ipa",
+          "size": 31124277,
+          "sha256": "822c7042311ff47710c9148c8edb5aab649cf85ce6ba96b9e8190feb91f45a51",
+          "minOSVersion": "11.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.developer.kernel.extended-virtual-addressing",
+          "com.apple.developer.kernel.increased-memory-limit",
+          "com.apple.private.security.container-required",
+          "com.apple.private.security.no-container",
+          "com.apple.private.security.no-sandbox",
+          "com.apple.private.security.storage.AppDataContainers",
+          "com.apple.private.security.storage.MobileDocuments",
+          "com.apple.security.iokit-user-client-class",
+          "get-task-allow",
+          "platform-application"
+        ],
+        "privacy": {
+          "NSCameraUsageDescription": "Your camera may be used to emulate Go!Cam, a camera accessory",
+          "NSLocalNetworkUsageDescription": "Your local network needs to be accessed by PPSSPP for network multiplayer support.",
+          "NSLocationWhenInUseUsageDescription": "Your location may be used to emulate Go!Explore, a GPS accessory",
+          "NSMicrophoneUsageDescription": "Your microphone may be used to emulate Go!Cam/Talkman, a microphone accessory",
+          "NSPhotoLibraryUsageDescription": "Access to your photos is needed to allow setting a background image."
+        }
+      }
+    },
+    {
+      "name": "iSH",
+      "bundleIdentifier": "app.ish.iSH",
+      "developerName": "ish-app",
+      "subtitle": "Linux shell for iOS",
+      "localizedDescription": "Linux shell for iOS",
+      "iconURL": "https://raw.githubusercontent.com/sleepingzhao/sideload-sources/main/icons/ish.png",
+      "category": "developer",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.3.2",
+          "buildVersion": "494",
+          "date": "2023-05-20T23:52:42Z",
+          "localizedDescription": "Fixed bugs:\r\n- Make better diagnostics work in the file provider too, to diagnose Files app issues",
+          "downloadURL": "https://github.com/ish-app/ish/releases/download/builds/494/iSH.ipa",
+          "size": 4232682,
+          "sha256": "74b22a209340c5dc6e94975d8c07e4814ae2299dfe0b62cfa22640090d80f36c",
+          "minOSVersion": "11.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "beta-reports-active",
+          "com.apple.developer.user-fonts",
+          "com.apple.security.application-groups",
+          "get-task-allow"
+        ],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "This is required for connecting to localhost and using the ping command.",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "Programs running in iSH will be allowed to track your location in the background.",
+          "NSLocationAlwaysUsageDescription": "Programs running in iSH will be allowed to track your location in the background.",
+          "NSLocationWhenInUseUsageDescription": "Programs running in iSH will be allowed to see your location."
+        }
+      }
+    },
+    {
+      "name": "Yattee",
+      "bundleIdentifier": "stream.yattee.app",
+      "developerName": "yattee",
+      "subtitle": "Privacy-oriented video player",
+      "localizedDescription": "Privacy oriented video player for iOS, tvOS and macOS",
+      "iconURL": "https://raw.githubusercontent.com/sleepingzhao/sideload-sources/main/icons/yattee.png",
+      "category": "entertainment",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.5.1",
+          "buildVersion": "174",
+          "date": "2024-01-28T14:45:07Z",
+          "localizedDescription": "## What's Changed\r\n\r\n* support for private instances by @stonerl in https://github.com/yattee/yattee/pull/565\r\n* honour the aspect ratio when resizing by @stonerl in https://github.com/yattee/yattee/pull/562\r\n* make links in description clickable by @stonerl in https://github.com/yattee/yattee/pull/560\r\n* make description collapsible by @stonerl in https://github.com/yattee/yattee/pull/559\r\n* macOS: disable hit testing when not expanded by @stonerl in https://github.com/yattee/yattee/pull/578\r\n* disable portraitUpsideDown on iPhones by @stonerl in https://github.com/yattee/yattee/pull/569\r\n* make chapters collapsible and highlight current chapter by @stonerl in https://github.com/yattee/yattee/pull/564\r\n* more robust regex for chapters from description by @stonerl in https://github.com/yattee/yattee/pull/597\r\n* Translations update from Weblate\r\n* Added Persian, Spanish, Turkish and Russian localizations\r\n* Other changes and improvements\r\n## New Contributors\r\n* @stonerl made their first contribution in https://github.com/yattee/yattee/pull/565\r\n\r\n**Full Changelog**: https://github.com/yattee/yattee/compare/v1.5...v1.5.1",
+          "downloadURL": "https://github.com/yattee/yattee/releases/download/v1.5.1/Yattee-1.5.1-iOS.ipa",
+          "size": 20792685,
+          "sha256": "92523775ad4b7c114ab79a23cf150d86cc5dc59a16f9006e6a4c31d8c463a589",
+          "minOSVersion": "14.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "beta-reports-active",
+          "com.apple.security.application-groups",
+          "get-task-allow"
+        ],
+        "privacy": {
+          "NSCameraUsageDescription": "Need camera access to take pictures"
+        }
+      }
+    },
+    {
+      "name": "Spotube",
+      "bundleIdentifier": "org.spotube.spotube.Spotube",
+      "developerName": "KRTirtho",
+      "subtitle": "Open-source music streaming",
+      "localizedDescription": "🎧 Open source music streaming app! Available for both desktop & mobile!",
+      "iconURL": "https://raw.githubusercontent.com/sleepingzhao/sideload-sources/main/icons/spotube.png",
+      "category": "entertainment",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-11-10T03:40:12Z",
+          "localizedDescription": "## Spotube V6 is here 🎉🚀\r\n\r\n### 🔥Highlights\r\n\r\n- Migration from Flutter to Compose Multiplatform, [learn why we did it](https://spotube.cc/blog/compose-multiplatform-migration/)\r\n- UI redesign, introducing [Millennium](https://github.com/team-spotube/millennium/) UI. 2000s look and feel with 2026's modernity\r\n- Jam sessions, play music with friends and family in sync. Runs on a new dedicated room server, with host-only controls and device bans to keep rooms safe\r\n- Full Android Auto integration. Browse, Library, Search all are there now, not just queue\r\n- iOS now plays audio through VLC, so every streaming format works, and keeps playing in the background\r\n- Migration from hetu_script to Kotlin for plugin development. Powered by [Zipline by Cashapp](https://github.com/cashapp/zipline/)\r\n- More extensibility, plugin support for Lyrics provider and Scrobbling providers\r\n- Redesigned plugin manager. Plugin login pages can only reach cookies and scripts of the domains they declare\r\n- Native Android APK, with reduced apk size, performance improvements and more native android integrations.\r\n- Relicensed from BSD-4-Clause to AGPL-3.0-or-later for a more Open Source friendly licensing. And for preventing distribution of closed source and maliciously modified Spotube.\r\n\r\n### 💫 Features\r\n\r\n- Migration to Compose Multiplatform\r\n- Add ChipTab component and refactor SearchScreen to use it\r\n- Add AutocompleteTextField component and integrate it into SearchScreen\r\n- Enhance AutocompleteTextField with focus management and dropdown behavior\r\n- Enhance AppSidebar with improved button interactions and visual feedback\r\n- Implement endless playback recommendations in DeviceAudioPlayerQueue\r\n- Add GhostIconButton component and enhance button interactions in TrackList\r\n- Replace IconButton with GhostIconButton in AppExpandedPlayer and AppLargePlayer for improved visual consistency\r\n- Replace IconButton with GhostIconButton in PlayerQueueContent and PlayableCard for visual consistency\r\n- Enhance UI components with LocalBaseUITheme for consistent styling and improved interactions\r\n- Enhance button styles and interactions in Buttons and Theme components for improved UI consistency\r\n- Simplify highlight implementation in UI components for improved readability and maintainability\r\n- Add genre selection and tabs to HomeScreen for improved content navigation\r\n- Implement artist overview screen with loading, error handling, and pagination for albums, related artists, and featured playlists\r\n- Add genre and featured browsing capabilities to MediaBrowseHelper\r\n- Implement playlist creation and editing functionality with UI components\r\n- Add 'Add to Playlist' functionality with UI components and dialogs\r\n- Add Toggle component and update UI to use it in place of Switch\r\n- Implement settings section cards for updates, desktop, language, caching, and plugins\r\n- Update icons in settings sections to use Iconsax library for improved UI consistency\r\n- Replace FeatherIcons with Iconsax in PluginCard and PluginPermissionsDialog for improved UI consistency\r\n- Refactor PluginPermissionsDialog to use custom UI components for improved consistency and readability\r\n- Enhance UI with shared element transitions and improve state management in album and playlist screens\r\n- Integrate Uniffi for audio metadata reading and writing with Lofty library\r\n- Replace FeatherIcons with Iconsax in window controls and update sidebar with better design\r\n- Implement haze effect and UI enhancements in AppLargePlayer and AppShell\r\n- Enhance haze effect integration in AppShell and AppSidebar for improved UI experience\r\n- Add adaptive dialog bottom sheet component and enhance plugin installation UI\r\n- Enhance AdaptiveDialogBottomSheet with dismiss icon and improve plugin screen layout\r\n- Implement CollectionView component and refactor Album, Playlist, SavedTracks screens for improved UI consistency\r\n- Add current time management in AudioPlayer for improved playback control\r\n- Simplify playback control logic in AudioPlayer by removing redundant state checks\r\n- Introduce AudioPlayerInterface and refactor AudioPlayer implementations for better abstraction\r\n- Update skipToNext and skipToPrevious methods in AudioPlayer for improved media item management\r\n- Refactor LyricsViewModel to use AudioPlayerInterface for improved abstraction\r\n- Add Discord Rich Presence integration for enhanced media playback visibility\r\n- Implement System Tray integration for window management and media controls\r\n- Add hover effect to menu items in System Tray for improved user experience\r\n- Add SSH debug session setup on failure for improved troubleshooting\r\n- Implement blacklist functionality for tracks and artists with UI updates\r\n- **systemtray**: Self-manage tray lifecycle via Koin DI\r\n- **plugin_interfaces**: Update Maven publishing configuration and add GitHub Actions workflow\r\n- **plugin_discovery**: Implement GitHub plugin discovery and add logo support in UI\r\n- **plugin_discovery**: Implement GitHub plugin discovery and add logo support and information dialog in UI\r\n- **plugin_install**: Add plugin installation dialog and release fetching functionality\r\n- Update dependencies and configure compose hot reload settings\r\n- Improve NewPipe video rank matching\r\n- Integrate Nucleus framework for enhanced window management and webview support\r\n- Implement system tray functionality with Compose Native Tray integration\r\n- **mediacontrol**: Implement SystemMediaControlService for OS media integration\r\n- **devices**: Add device discovery and remote control features\r\n- **deeplinks**: Implement deep link handling for jam sessions\r\n- **remote-control**: Implement remote playback functionality and UI components\r\n- **remote-control**: Enhance queue management and player state synchronization\r\n- **remote-control**: Enhance remote playback functionality with new commands and UI integration\r\n- **webrtc**: Update ICE server configuration and enhance logging for peer connection events\r\n- **jam-session**: Add connection state management and update UI feedback for session status\r\n- **jam-session**: Enhance jam session functionality with improved playback synchronization and error handling\r\n- **remote-control**: Refactor service registration and cleanup logic for improved reliability\r\n- **jam-session**: Integrate MQTT broker configuration and enhance jam session settings\r\n- **jam-session**: Implement track addition to jam session and enhance UI feedback for jam state\r\n- **jam-session**: Enhance guest functionality with track addition and participant moderation options\r\n- **release**: Add support for Linux ARM64 builds and artifact uploads\r\n- **player-options**: Add PlayerOptionsViewModel and enhance player UI with options menu\r\n- **player-options**: Enhance options menu with localized strings and icons\r\n- **jam-settings**: Implement JamSettings screen and view model for broker configuration\r\n- Refactor track source management to support plugin-specific caching and retrieval\r\n- Implement shuffle play functionality for albums, playlists, and saved tracks\r\n- **navigation**: Refactor sidebar and bottombar navigation structure with new tab and group models\r\n- **search**: Enhance LazyRow with drag scrolling functionality\r\n- **autocomplete**: Simplify focus management and remove unused key event handling\r\n- **update**: Implement update checker with dialog for available updates\r\n- **update**: Refactor update checking mechanism and implement new dialog for app and plugin updates\r\n- **scrobble**: Implement ScrobbleManager to handle track scrobbling and integrate with audio player\r\n- **welcome**: Implement onboarding flow with multiple pages and donation options\r\n- **previews**: Add comprehensive previews for UI components including sliders, toggles, checkboxes, and text fields\r\n- **settings**: Add 'About' section and improve header visibility in settings sections\r\n- **surface**: Implement Frutiger-Aero themed surfaces with glass and acrylic styles\r\n- **ui**: Replace Scaffold with BaseScaffold for consistent surface theming across screens\r\n- **ui**: New custom surface integration on all components\r\n- **onboarding**: Enhance welcome screen with structured guide steps and improved layout\r\n- **player**: Add content descriptions for play, pause, and add to queue actions\r\n- **support**: Implement support reminder dialog and donation options\r\n- **player**: Refactor artist display and improve search field labels\r\n- **search**: Enhance search functionality with recent search suggestions and improved UI components\r\n- **sidebar**: Adjust spacing in sidebar and setting cards for improved layout\r\n- **jam**: Implement group jam functionality with UI components and state management\r\n- **library**: Enhance library UI with new tab titles, filtering options, and improved state management\r\n- **library**: Add Library screen list mode beside grid mode, Local Track, Download screen, Local Library folders dialog visual improvement\r\n- **ui**: Integrate LocalTextStyle for dynamic tinting in player controls and UI components\r\n- **navigation**: Add custom navigation transition specifications for push and pop actions\r\n- **i18n**: Replace hardcoded strings with localized resources across multiple components\r\n- **plugin**: Implement MetadataPluginGuard to manage plugin dependencies and user prompts\r\n- **ui**: Replace IndeterminateProgress with new loading components and enhance dialog structures\r\n- **ui**: Update MillenniumModalBottomSheet with compact padding and spacing adjustments\r\n- **plugin**: Add login prompt for metadata plugin access and implement authentication view model\r\n- **user-agents**: Implement dynamic user agent fetching and caching mechanism\r\n- **lyrics**: Implement SyncedLyricsList component and enhance LyricsViewModel for better state management\r\n- **server**: Implement port fallback mechanism for playback proxy server\r\n- **window**: Implement window state persistence and restoration\r\n- Enhance Android build configuration with stable/nightly flavors and update launcher icons\r\n- **graalvm**: Enable GraalVM native image support and update packaging configurations\r\n- **local-tracks**: Implement LocalFolder screen and view model for folder navigation\r\n- **navigation**: Implement fade-through and stack transition animations for navigation\r\n- **remote**: Redesign remote control and devices screens, fix connection issues\r\n- Download diagnostics, live connect status, remote settings on devices screen\r\n- Enhance loading states for various UI components and update dependencies\r\n- **packaging**: Flathub, AUR, WinGet and Chocolatey publishing\r\n- **plugin**: Implement automatic plugin updates and enhance JSON parsing\r\n- **jam**: Replace MQTT with a Durable Object room server and synced playback\r\n- **jam**: Harden the room server, add device bans and friendly names\r\n- **ios**: Play audio with VLCKit instead of AVPlayer\r\n- **ios**: Drop AVPlayer-era streaming format restrictions\r\n- Add iOS background playback support ([#3170](https://github.com/team-spotube/spotube/issues/3170))\r\n- **update**: Compare app releases with full SemVer\r\n- **plugins**: Redesign the plugin manager\r\n- **plugins**: Limit WebView cookie and script access to declared domains\r\n- **plugins**: Download the public suffix list daily instead of bundling it\r\n- **plugins**: Enhance built-in plugin handling and add removal option for user-installed plugins\r\n\r\n### 🪲 Bug Fixes\r\n\r\n- **newpipe**: Fallback to muxed streams if no audio stream is available\r\n- Dismiss search dropdown and keyboard on submission\r\n- Custom image helper null exception\r\n- **plugin**: Reload Zipline service on same-version replace\r\n- Convert buildCurrentMediaItemList to a suspend function for coroutine support\r\n- Enhance Discord RPC connection management with cooldown and error handling\r\n- Cached track audio not being invalidated causing alternative track source to not being played\r\n- Play next not working\r\n- Update pendingNextIndex when playing a track from the playlist\r\n- **webview**: Linux webview crashing the app\r\n- Add mavenLocal() to plugin and dependency resolution management\r\n- **plugin**: Handle service closure exception during authentication check\r\n- **sidebar**: Add spacer to AppSidebar for improved layout\r\n- **remote-control**: Update connection handling and improve logging for remote control events\r\n- Add window insets to top bar and bottom navigation bar, queue sheet\r\n- **stream-proxy**: Stream upstream audio instead of buffering the whole track\r\n- **newpipe**: Fall back through multiple searches when ISRC search misses\r\n- **audio-api**: Enhance fallback mechanism for text search results in YouTube\r\n- **audio-player**: Android shuffle wasnt working\r\n- **stream-proxy**: Improve logging for cache timeout and handle disconnection scenarios\r\n- **macos**: Add GraalVM runtime dependency and initialize GraalVm in main function\r\n- **android**: Create intermediate directories for Rust targets to prevent runtime errors\r\n- **android**: Update sharing functionality to use chooser intent with new task flag\r\n- **android**: Simplify service start logic for PlaybackService to avoid crashes on background playback\r\n- **android**: Update playback state management to ensure guests follow host's play state\r\n- **android**: App stuck on splash screen from main-thread string loading\r\n- **downloads**: Respect download format/quality and never save manifests or video\r\n- **ios**: Run Zipline on an 8 MiB stack thread\r\n- **server**: Don't crash when the proxy port is still in use\r\n- **ios**: Stream formats AVPlayer can play\r\n- **gradle**: Restore VFS watch setting and clean up properties\r\n- **build**: Restore version catalog lost in dev merge\r\n- **ios**: Make the login WebView identify as Mobile Safari\r\n- **android**: Use desugar_jdk_libs_nio so URLEncoder.encode(String, Charset) is backported on API < 33\r\n- **flatpak**: Grant the Wayland socket so the webview doesn't render black\r\n- **jam**: Keep guests on the host's recording across song changes\r\n- **desktop**: Stop non-composable string lookups from querying the system theme\r\n- Stop memory blow-ups and crashes with large lists and local media\r\n- **ios**: Use MobileVLCKit from CocoaPods instead of a git Swift package\r\n- Crash at startup from a Koin cycle in DeviceAudioPlayerQueue\r\n- Update default Jam server URL to new endpoint\r\n- **linux**: Bundle libselinux in the AppImage\r\n- **artist**: Play the tapped top track instead of the first one\r\n- **welcome**: Keep step tabs and pages readable on narrow windows\r\n- **plugins**: Keep public suffix list updates off the startup and call paths\r\n\r\n## New Contributors\r\n\r\n- @tomasalias made their first contribution in https://github.com/team-spotube/spotube/pull/2919\r\n- @Akshat-104 made their first contribution in https://github.com/team-spotube/spotube/pull/3032\r\n- @henrik242 made their first contribution in https://github.com/team-spotube/spotube/pull/3136\r\n- @wuqqers made their first contribution in https://github.com/team-spotube/spotube/pull/3132\r\n- @samuelegiacomin-stack made their first contribution in https://github.com/team-spotube/spotube/pull/3170\r\n\r\n**Full Changelog**: https://github.com/team-spotube/spotube/compare/v5.1.2...v6.0.0",
+          "downloadURL": "https://github.com/team-spotube/spotube/releases/download/v6.0.0/Spotube-ios.ipa",
+          "size": 45020424,
+          "sha256": "801f3039bab4d09c9ff290d52a495c37aa6707e74bf3d27d22d4b5fcd85fe5fe",
+          "minOSVersion": "18.2"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Required to discover local network devices"
+        }
+      }
+    }
+  ],
+  "news": []
+}
