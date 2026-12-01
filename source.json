@@ -112,6 +112,16 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.0.7",
+          "buildVersion": "19",
+          "date": "2026-12-01T09:11:52Z",
+          "localizedDescription": "# CarWithin 1.0.7（19）\n\n- **凯越 625X**修复仪表投屏握手，一台实车已确认 640×480 出画。打开仪表互联页面，加入仪表 Wi-Fi，选择「凯越 625X」后启动 CarPlay，无需扫码。其他固件和长时间运行仍待验证。\n- **九号 4.3 寸**支持蓝牙配对与自动唤醒。收到有效仪表心跳后才发画面，失联后自动停发。\n- **仪表预设**新增本田 NS150LA、NS125LA ABS 5 寸 TFT，以及张雪 500RR 25／26 款实验档。\n- **CarPlay 画面**支持按输出调整显示区域，修复画中画关闭后有时无法重新开启的问题。\n- **BMS 卡片**新增大字样式、拖动布局和剩余／总容量显示，支持电岭只读接入及小哈广播电量。\n\n两款本田均已有贡献者实车出画记录。九号 4.3 寸的长时间黑屏或重启、张雪各年款及新 BMS 设备仍需对应硬件复测。小哈仅提供电量，后台刷新受 iOS 蓝牙广播限制。\n\n## 安装与更新\n\n下载 `CarWithin-1.0.7-unsigned.ipa` 并自行签名。覆盖安装时沿用之前安装所用的最终 Bundle ID 和兼容签名配置。最低部署目标为 iOS/iPadOS 16.0，旧系统仍需实测。\n\n附件包括未签名 IPA、对应源码、`ios-update.json` 和 `SHA256SUMS`。",
+          "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.0.7/CarWithin-1.0.7-unsigned.ipa",
+          "size": 4309572,
+          "sha256": "b0c4a77f2dba726cb19329615eb26d21f287ed128f8381666c0e40859b114d98",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.0.6",
           "buildVersion": "18",
           "date": "2026-11-27T09:36:33Z",
@@ -126,6 +136,7 @@
         "entitlements": [],
         "privacy": {
           "NSBluetoothAlwaysUsageDescription": "CarWithin 使用蓝牙连接 CarPlay 设备、配对所选九号车辆并开启仪表导航，以及读取已选 ANT BMS 的电池状态。",
+          "NSCameraUsageDescription": "CarWithin 使用相机读取仪表的配对二维码。",
           "NSLocalNetworkUsageDescription": "CarWithin 需要访问本地网络，以接收 CarPlay 音视频，并在你选择时把画面或声音发送给局域网接收设备。",
           "NSLocationWhenInUseUsageDescription": "CarWithin 仅使用定位权限读取当前 Wi-Fi 名称，不会收集位置坐标。",
           "NSMicrophoneUsageDescription": "CarWithin 需要使用麦克风，将 Siri 和通话语音传回 iPhone。",
@@ -186,6 +197,16 @@
       "category": "utilities",
       "screenshots": [],
       "versions": [
+        {
+          "version": "2.3.0",
+          "buildVersion": "1",
+          "date": "2026-12-01T13:25:01Z",
+          "localizedDescription": "## What’s new:\r\n- iPhone Duo support.\r\n- iPhone Duo oriented VLC mode, in tabletop mode, watch on the top half and keep VLC’s playback controls within reach on the bottom half.\r\n- Pinch to fill. Pinch out in VLC to fill the screen, then pinch in to fit the whole picture again.\r\n- Tamil and Turkish are now available in iTorrent.\r\n\r\n## Improvements:\r\n- Polished navigation and toolbars for iOS 27.\r\n- Refreshed download Live Activities on the Lock Screen.\r\n- Updated libtorrent to 2.1.2 \r\n- Improved Picture in Picture and AirPlay playback in VLC.\r\n- Refreshed the Patreon supporters list.\r\n\r\n## Fixes:\r\n- Fixed false download-complete notifications when reopening the app.\r\n- Fixed crashes when browsing torrent files or managing trackers.\r\n- Improved stability when switching background download modes.\r\n\r\nFull Changelog [v2.2.0-1…v2.3.0-1](https://github.com/XITRIX/iTorrent/compare/v2.2.0-1...v2.3.0-1)",
+          "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.3.0-1/iTorrent.ipa",
+          "size": 25073464,
+          "sha256": "28bfb87d3b252623e0d3b933db583f851d0803824bbaf99940162c218e6dd721",
+          "minOSVersion": "16.0"
+        },
         {
           "version": "2.2.0",
           "buildVersion": "1",

@@ -24,14 +24,14 @@
     },
     "xmz28/CarWithin": {
       "bundleIdentifier": "com.hanlinzhou.SameDeviceCarPlayPoC",
-      "version": "1.0.6",
-      "buildVersion": "18",
-      "sha256": "3a8c11b4d414301d1ee94e2e6562d7adb0791adc3ac5d749a430ab315299a555",
-      "size": 3963169,
-      "assetName": "CarWithin-1.0.6-unsigned.ipa",
-      "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.0.6/CarWithin-1.0.6-unsigned.ipa",
-      "releaseTag": "v1.0.6",
-      "releaseDate": "2026-11-27T09:36:33Z"
+      "version": "1.0.7",
+      "buildVersion": "19",
+      "sha256": "b0c4a77f2dba726cb19329615eb26d21f287ed128f8381666c0e40859b114d98",
+      "size": 4309572,
+      "assetName": "CarWithin-1.0.7-unsigned.ipa",
+      "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.0.7/CarWithin-1.0.7-unsigned.ipa",
+      "releaseTag": "v1.0.7",
+      "releaseDate": "2026-12-01T09:11:52Z"
     },
     "utmapp/UTM": {
       "bundleIdentifier": "com.utmapp.UTM",
@@ -46,14 +46,14 @@
     },
     "XITRIX/iTorrent": {
       "bundleIdentifier": "com.xitrix.iTorrent2",
-      "version": "2.2.0",
+      "version": "2.3.0",
       "buildVersion": "1",
-      "sha256": "50457a89299bd62836ca1eb1ae0a5adbe097454c58ce67605bbe6710c37193d7",
-      "size": 24288935,
+      "sha256": "28bfb87d3b252623e0d3b933db583f851d0803824bbaf99940162c218e6dd721",
+      "size": 25073464,
       "assetName": "iTorrent.ipa",
-      "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.2.0-1/iTorrent.ipa",
-      "releaseTag": "v2.2.0-1",
-      "releaseDate": "2026-07-19T09:59:41Z"
+      "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.3.0-1/iTorrent.ipa",
+      "releaseTag": "v2.3.0-1",
+      "releaseDate": "2026-12-01T13:25:01Z"
     },
     "khcrysalis/Feather": {
       "bundleIdentifier": "thewonderofyou.Feather",
