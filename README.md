@@ -55,7 +55,7 @@ livecontainer://sources?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsleepingzh
 - 逐个仓库选择**最新的稳定 Release**，忽略 Draft、Pre-release，以及标签或标题中包含 alpha、beta、nightly、rc、preview 等字样的版本；标题包含 `DO NOT USE` 的版本也会被跳过。
 - 只使用 Release 中的官方 `.ipa` 资产。若最新稳定版没有匹配的 IPA，会向前查找最近一个包含 IPA 的稳定版。
 - 从 IPA 本身读取名称、Bundle ID、版本号、构建号、最低系统版本、图标、隐私权限和代码签名 entitlements，不手工编造元数据。
-- 记录每个 IPA 的 SHA-256 到 `checksums.json`。若同一个版本（版本号 + 构建号）的 SHA-256 发生变化，该应用**停止更新并保留上次可用条目**，同时工作流失败告警。
+- 记录每个 IPA 的 SHA-256 到 `checksums.json`。若同一个 Release 里已发布的版本（版本号 + 构建号）的 SHA-256 发生变化，该应用**停止更新并保留上次可用条目**，同时工作流失败告警；作者发布新 Release 但仍沿用相同版本号时，按正常更新处理。
 - 没有官方 IPA 的项目会被跳过，原因写入 `checksums.json` 的 `skipped` 字段；如果之前已有可用条目，会保留上次的官方版本而不是直接删除。
 - 订阅地址通过 `raw.githubusercontent.com` 提供，不需要 GitHub Pages、后端或数据库。
 

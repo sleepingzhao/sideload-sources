@@ -696,16 +696,22 @@ def process_app(
         raise SkipApp("IPA is missing CFBundleIdentifier or CFBundleShortVersionString")
 
     existing = existing_by_bundle.get(bundle_id)
-    if (
-        previous_checksum
+    release_tag = release.get("tag_name") or ""
+    same_version = (
+        previous_checksum is not None
         and previous_checksum.get("version") == version
         and previous_checksum.get("buildVersion") == build_version
-        and previous_sha
-        and previous_sha != sha256
-    ):
-        raise IntegrityError(
-            f"version {version} (build {build_version}) was previously published as "
-            f"sha256:{previous_sha}, but now has sha256:{sha256}"
+    )
+    if same_version and previous_sha and previous_sha != sha256:
+        if previous_checksum.get("releaseTag") == release_tag:
+            raise IntegrityError(
+                f"version {version} (build {build_version}) in release {release_tag} "
+                f"was previously published as sha256:{previous_sha}, "
+                f"but now has sha256:{sha256}"
+            )
+        print(
+            f"  release {release_tag} keeps version {version} (build {build_version}) "
+            f"but has new content; updating"
         )
 
     icon_url = resolve_icon(slug, cfg, icon_bytes, bundle_id, owner)

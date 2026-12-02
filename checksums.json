@@ -125,12 +125,12 @@
       "bundleIdentifier": "org.spotube.spotube.Spotube",
       "version": "1.0",
       "buildVersion": "1",
-      "sha256": "801f3039bab4d09c9ff290d52a495c37aa6707e74bf3d27d22d4b5fcd85fe5fe",
-      "size": 45020424,
+      "sha256": "922c996d749a07a9d8c2e7712099e69a1f060462fe4934b80fa9ec698f0fa850",
+      "size": 46848748,
       "assetName": "Spotube-ios.ipa",
-      "downloadURL": "https://github.com/team-spotube/spotube/releases/download/v6.0.0/Spotube-ios.ipa",
-      "releaseTag": "v6.0.0",
-      "releaseDate": "2026-11-10T03:40:12Z"
+      "downloadURL": "https://github.com/team-spotube/spotube/releases/download/v6.1.0/Spotube-ios.ipa",
+      "releaseTag": "v6.1.0",
+      "releaseDate": "2026-12-01T08:58:44Z"
     },
     "StikDebug/StikDebug": {
       "bundleIdentifier": "com.stik.stikdebug",
