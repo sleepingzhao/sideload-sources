@@ -24,14 +24,14 @@
     },
     "xmz28/CarWithin": {
       "bundleIdentifier": "com.hanlinzhou.SameDeviceCarPlayPoC",
-      "version": "1.0.7",
-      "buildVersion": "19",
-      "sha256": "b0c4a77f2dba726cb19329615eb26d21f287ed128f8381666c0e40859b114d98",
-      "size": 4309572,
-      "assetName": "CarWithin-1.0.7-unsigned.ipa",
-      "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.0.7/CarWithin-1.0.7-unsigned.ipa",
-      "releaseTag": "v1.0.7",
-      "releaseDate": "2026-12-01T09:11:52Z"
+      "version": "1.0.8",
+      "buildVersion": "20",
+      "sha256": "dd7be162c92355effe35bb9182f7868193208c2fe680d66d1cbf71bb104eb64b",
+      "size": 4434029,
+      "assetName": "CarWithin-1.0.8-unsigned.ipa",
+      "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.0.8/CarWithin-1.0.8-unsigned.ipa",
+      "releaseTag": "v1.0.8",
+      "releaseDate": "2026-12-02T08:48:42Z"
     },
     "utmapp/UTM": {
       "bundleIdentifier": "com.utmapp.UTM",
