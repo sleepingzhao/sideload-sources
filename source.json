@@ -112,6 +112,16 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.0.11",
+          "buildVersion": "23",
+          "date": "2026-12-07T09:27:14Z",
+          "localizedDescription": "# CarWithin iOS 1.0.11（23）\n\n- 新增台铃 7 寸、升仕 150D、极核 AE3／AE3i 5 寸实验档。台铃 7 寸和升仕 150D 已通过模拟仪表测试，仍待实车确认出画。\n- 修正极核 AE5i Pro 与贝纳利 552X 24 款通用档的初始画布。\n- 改善九号 5／7 寸回连。首驱控制通道断开后，如果画面仍能发送，会继续投屏。春风及极核 6.2 寸回连超时后，开启自动启动的设备可在重新检测到仪表时再次启动。\n- 灵动岛与实时活动在全新安装时默认关闭，保留已有设置。\n\n下载 IPA 后用原来的工具签名，覆盖更新时沿用原先的 Bundle ID 和签名配置。IPA 内置本机 CarPlay 所需的 MFi 配件身份。源码构建与开发测试见 [SOURCE-BUILD.md](https://github.com/xmz28/CarWithin/blob/v1.0.11/SOURCE-BUILD.md)。",
+          "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.0.11/CarWithin-1.0.11-unsigned.ipa",
+          "size": 5580347,
+          "sha256": "d51bc1ab23e5cd58c8aa4060a2b809fdac93523e049217fa3ecaad135c39f894",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.0.10",
           "buildVersion": "22",
           "date": "2026-12-04T08:31:43Z",
@@ -149,16 +159,6 @@
           "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.0.7/CarWithin-1.0.7-unsigned.ipa",
           "size": 4309572,
           "sha256": "b0c4a77f2dba726cb19329615eb26d21f287ed128f8381666c0e40859b114d98",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.0.6",
-          "buildVersion": "18",
-          "date": "2026-11-27T09:36:33Z",
-          "localizedDescription": "# CarWithin 1.0.6（18）\n\n- 新增支持首驱 480×208 仪表投屏。\n- 新增极核 AE4i Pro+ 入口；改进春风协商、重试与编码恢复。\n- 扩展可选 BMS 电池卡片与多品牌接入。\n- 新增多车型仪表方案，完善连接诊断。\n\n首驱成功反馈仅覆盖测试仪表。其他新增仪表、BMS 板型和实验功能仍需硬件验收。\n\n## 安装与更新\n\n下载 `CarWithin-1.0.6-unsigned.ipa`，使用自己的签名方式安装。重签沿用此前安装版本的最终 Bundle ID 与兼容签名身份；不要默认卸载旧版。最低 iOS/iPadOS 16.0，旧系统运行仍需验证。\n\n附件包括未签名 IPA、对应源码、ios-update.json 与 SHA256SUMS。公开包 Bundle ID 为 `com.hanlinzhou.SameDeviceCarPlayPoC`；维护者手机审核包使用 `com.xmz28.SameDeviceCarPlayPoC`。\n\n---\n\n## English\n\nAdded support for Shouqu 480×208 instrument projection. This release also adds ZEEHO AE4i Pro+, improves CFMOTO negotiation and recovery, expands optional BMS support, and adds motorcycle instrument profiles and diagnostics.\n\nThe Shouqu report covers the tested instrument only. Other new hardware and experimental profiles require validation. Download the unsigned IPA and sign it yourself, keeping your existing final Bundle ID and a compatible signing identity when updating. Minimum deployment target: iOS/iPadOS 16.0.",
-          "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.0.6/CarWithin-1.0.6-unsigned.ipa",
-          "size": 3963169,
-          "sha256": "3a8c11b4d414301d1ee94e2e6562d7adb0791adc3ac5d749a430ab315299a555",
           "minOSVersion": "16.0"
         }
       ],
