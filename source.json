@@ -112,6 +112,16 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.1.1",
+          "buildVersion": "25",
+          "date": "2026-12-09T07:53:49Z",
+          "localizedDescription": "# CarWithin iOS 1.1.1（构建 25）\n\n- **车型预设导入与更新**：可在「设置 → 车型预设」从本地 `.cwprofile` 文件、GitHub 链接或二维码添加车型。导入档位优先显示在「当前输出」顶部，支持单档与分组子菜单、左滑删除及 GitHub Release 自动检查更新（地址、端口或协议规则变更需手动确认）。\n- **声明式协议引擎**：扩展可导入协议能力，支持声明 TCP／UDP 控制报文模板、心跳、长度前缀与偏移应答匹配、UDP 视频分片（H.264／JPEG）及独立的 CarPlay 源画布尺寸。第三方预设开发规范与公开示例见 [`docs/vehicle-presets.md`](https://github.com/xmz28/CarWithin/blob/v1.1.1/docs/vehicle-presets.md) 与 [`Examples/VehiclePresets`](https://github.com/xmz28/CarWithin/tree/v1.1.1/Examples/VehiclePresets)。\n\n## 安装与测试范围\n\n最低安装目标为 iOS／iPadOS 16.0。IPA 需自行签名安装。覆盖安装时沿用之前安装所用的最终 Bundle ID 和兼容签名配置。\n\n已在九号 5 寸仪表上验证声明式协议预设实车出画，并验证预设导入、分组管理、SHA-256 更新校验及回环协议收发。长时间运行、断线回连及其他车型与尺寸仪表仍需对应设备测试。声明式引擎仅支持规范列出的报文模板与 H.264／JPEG 分片，不承载任意脚本或自定义加密协议。此次为 iOS 更新。",
+          "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.1.1/CarWithin-1.1.1-unsigned.ipa",
+          "size": 6526550,
+          "sha256": "591bcf81f9aaee98920cb96bc325632df0df5ecb35ae5fd1552a772428bd4ee3",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.1.0",
           "buildVersion": "24",
           "date": "2026-12-08T03:29:35Z",
@@ -149,16 +159,6 @@
           "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.0.9/CarWithin-1.0.9-unsigned.ipa",
           "size": 4475283,
           "sha256": "af01b006b299d93d477aaaa20a9c7ab35ba7c514fb6f88250febf8344c460578",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.0.8",
-          "buildVersion": "20",
-          "date": "2026-12-02T08:48:42Z",
-          "localizedDescription": "## CarWithin iOS 1.0.8\n\n- **首驱仪表**：4.3 寸静止画面会定时补帧。新增 5 寸、6.2 寸实验档，6.2 寸兼容仪表上报的 1024×512 和 1024×544。首驱持续出画仍待实车复测。\n- **九号 4.3 寸**：缩短新画面等待发送的时间，已通过实车验证。\n- **极核**：修复使用 AE4i Pro+ 档的部分仪表约 10 秒后断开的问题，新增 AE5i Pro 6.2 寸档位。\n- **新车型**：新增本田 NS150GX（25 款）、赛科龙 RT150E，以及 Leon 提供的十个实验仪表档。凯越 450RR 曼岛Ⅱ另有独立 H.264 实验档。\n- 设置里的「车辆」改为「车辆名称与按钮」，补充开发与测试贡献名单。\n\n构建 20，支持 iOS／iPadOS 16 或更新版本。IPA 未签名，请自行签名安装。覆盖安装时请沿用原来的签名后 Bundle ID。",
-          "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.0.8/CarWithin-1.0.8-unsigned.ipa",
-          "size": 4434029,
-          "sha256": "dd7be162c92355effe35bb9182f7868193208c2fe680d66d1cbf71bb104eb64b",
           "minOSVersion": "16.0"
         }
       ],
@@ -269,6 +269,16 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "2.10.0",
+          "buildVersion": "2.10.0",
+          "date": "2026-12-09T05:49:34Z",
+          "localizedDescription": "Thank you for all your feedback and contributions!\r\n\r\n> [!TIP]\r\n> For `idevice` configuration, you can use [Impactor](https://github.com/claration/Impactor?tab=readme-ov-file#pairing-file) for easily retrieving a pairing file for installing!\r\n\r\n## What's Changed\r\n* Added app update checker inside of library.\r\n* Added option to merge entitlements inside of signing options.\r\n* Added option to force disable Liquid Glass in signing options by @ssalggnikool  in #678\r\n* Added Korean localization by @seomin0610 in #674\r\n* Added an alert before initiating a download via URL scheme.\r\n* Added minimum iOS information within app details by @Am1nCmd in #721\r\n* Added MikeBuildsApps as a default source.\r\n* Fixed Mac Catalyst importing issues by @Nyasami in #763\r\n* Fixed crash when checking certificate revocation.\r\n* Removed unused settings bundle.\r\n\r\n## New Contributors\r\n* @seomin0610 made their first contribution in https://github.com/claration/Feather/pull/674\r\n\r\n**Full Changelog**: https://github.com/claration/Feather/compare/v2.9.0...v2.10.1",
+          "downloadURL": "https://github.com/claration/feather/releases/download/v2.10.1/Feather.ipa",
+          "size": 14207944,
+          "sha256": "5eae7eb0ed3050a3f0d2e212c324e6ac8b7fa3f21721414e10c6ff952222fb6d",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.9.0",
           "buildVersion": "1",
           "date": "2026-07-05T02:11:53Z",
@@ -375,6 +385,16 @@
       "category": "games",
       "screenshots": [],
       "versions": [
+        {
+          "version": "20000.0.0",
+          "buildVersion": "20000.0.0",
+          "date": "2026-12-09T13:58:58Z",
+          "localizedDescription": "PPSSPP is a cross-platform PSP emulator. See the [release announcement](https://www.ppsspp.org/news/release-2.0/) for what's new, and the [downloads page](https://www.ppsspp.org/download/) for all platforms.",
+          "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v2.0/PPSSPP-iOS-v2.0.ipa",
+          "size": 20422762,
+          "sha256": "0fe8c024709b0db75f3f0947467abd884a2552a8a4d1f522ed021a0f6c41a29f",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "1.20.4",
           "buildVersion": "1.20.4",

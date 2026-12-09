@@ -24,14 +24,14 @@
     },
     "xmz28/CarWithin": {
       "bundleIdentifier": "com.hanlinzhou.SameDeviceCarPlayPoC",
-      "version": "1.1.0",
-      "buildVersion": "24",
-      "sha256": "6a84bc50e9d6ce4aa162d3ac5a0a59db2a536db5db84afee4671b97bab83baf5",
-      "size": 6363202,
-      "assetName": "CarWithin-1.1.0-unsigned.ipa",
-      "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.1.0/CarWithin-1.1.0-unsigned.ipa",
-      "releaseTag": "v1.1.0",
-      "releaseDate": "2026-12-08T03:29:35Z"
+      "version": "1.1.1",
+      "buildVersion": "25",
+      "sha256": "591bcf81f9aaee98920cb96bc325632df0df5ecb35ae5fd1552a772428bd4ee3",
+      "size": 6526550,
+      "assetName": "CarWithin-1.1.1-unsigned.ipa",
+      "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.1.1/CarWithin-1.1.1-unsigned.ipa",
+      "releaseTag": "v1.1.1",
+      "releaseDate": "2026-12-09T07:53:49Z"
     },
     "utmapp/UTM": {
       "bundleIdentifier": "com.utmapp.UTM",
@@ -57,14 +57,14 @@
     },
     "khcrysalis/Feather": {
       "bundleIdentifier": "thewonderofyou.Feather",
-      "version": "2.9.0",
-      "buildVersion": "1",
-      "sha256": "833c57d3c4bf4b4a9fe408be72e1c720cbb949f736a00286750f50e7915730ea",
-      "size": 14241853,
+      "version": "2.10.0",
+      "buildVersion": "2.10.0",
+      "sha256": "5eae7eb0ed3050a3f0d2e212c324e6ac8b7fa3f21721414e10c6ff952222fb6d",
+      "size": 14207944,
       "assetName": "Feather.ipa",
-      "downloadURL": "https://github.com/claration/feather/releases/download/v2.9.0/Feather.ipa",
-      "releaseTag": "v2.9.0",
-      "releaseDate": "2026-07-05T02:11:53Z"
+      "downloadURL": "https://github.com/claration/feather/releases/download/v2.10.1/Feather.ipa",
+      "releaseTag": "v2.10.1",
+      "releaseDate": "2026-12-09T05:49:34Z"
     },
     "rileytestut/Delta": {
       "bundleIdentifier": "com.rileytestut.Delta",
@@ -90,14 +90,14 @@
     },
     "hrydgard/ppsspp": {
       "bundleIdentifier": "org.ppsspp.ppsspp",
-      "version": "1.20.4",
-      "buildVersion": "1.20.4",
-      "sha256": "822c7042311ff47710c9148c8edb5aab649cf85ce6ba96b9e8190feb91f45a51",
-      "size": 31124277,
-      "assetName": "PPSSPP-iOS-v1.20.4.ipa",
-      "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v1.20.4/PPSSPP-iOS-v1.20.4.ipa",
-      "releaseTag": "v1.20.4",
-      "releaseDate": "2026-05-16T12:35:08Z"
+      "version": "20000.0.0",
+      "buildVersion": "20000.0.0",
+      "sha256": "0fe8c024709b0db75f3f0947467abd884a2552a8a4d1f522ed021a0f6c41a29f",
+      "size": 20422762,
+      "assetName": "PPSSPP-iOS-v2.0.ipa",
+      "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v2.0/PPSSPP-iOS-v2.0.ipa",
+      "releaseTag": "v2.0",
+      "releaseDate": "2026-12-09T13:58:58Z"
     },
     "ish-app/ish": {
       "bundleIdentifier": "app.ish.iSH",
