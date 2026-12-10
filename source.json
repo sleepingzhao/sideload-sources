@@ -112,6 +112,16 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.1.2",
+          "buildVersion": "26",
+          "date": "2026-12-10T14:13:43Z",
+          "localizedDescription": "# CarWithin iOS 1.1.2\n\n## 仪表投屏\n\n- 新增 **五羊本田 NWT150 Pro（2025 款）7 寸仪表实验档**，支持仪表控制确认、时间应答和重连后请求关键帧。 [#288](https://github.com/xmz28/CarWithin/pull/288)\n- 修复 **五羊本田 NWG150** 因缺少通道确认而循环重连的问题。 [#299](https://github.com/xmz28/CarWithin/pull/299)\n- 改善 **无极 250RR** 的拉帧积压和重复送帧，减少由此引起的花屏。 [#302](https://github.com/xmz28/CarWithin/pull/302)\n- 调整 **春风 800MT-X** 的竖屏源画布和图标布局，针对旧版 iOS 上的裁切与底栏重叠。 [#294](https://github.com/xmz28/CarWithin/pull/294)\n\n## 诊断与 BMS\n\n- 在「设置 → 日志 → 调试模式」可查看、分享和清理诊断日志。开启后最多保留 4 天的记录，每天上限 4 MB。关闭后仍可导出简短的诊断日志。 [#296](https://github.com/xmz28/CarWithin/pull/296)\n- **艳阳 BMS** 辅助读取超时后恢复主数据轮询，避免总压等读数停更。 [#260](https://github.com/xmz28/CarWithin/pull/260)\n\n## 安装\n\n- **构建 26**，最低支持 iOS／iPadOS 16.0。下载 `CarWithin-1.1.2-unsigned.ipa` 后用侧载工具签名安装。覆盖升级时沿用之前安装的 Bundle ID 和兼容的签名配置。\n- NWT150 Pro 与 800MT-X 联合测试版已通过维护者兼容性复测。800MT-X 在 iOS 16–18 上的布局效果，以及 250RR 调整后的持续出画表现，仍待对应设备复测。\n\n## English\n\n- Added an experimental preset for the 2025 Wuyang Honda NWT150 Pro 7-inch dashboard.\n- Fixed reconnect loops on the NWG150, improved frame pacing on the Voge 250RR, and adjusted the CFMOTO 800MT-X portrait layout.\n- Added Debug Mode for viewing, sharing, and clearing diagnostic logs. Fixed YanYang BMS polling when an auxiliary read times out.\n- Build 26 requires iOS or iPadOS 16.0 or later. Sign the unsigned IPA before installing. Reuse your existing bundle identifier and a compatible signing setup when updating.",
+          "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.1.2/CarWithin-1.1.2-unsigned.ipa",
+          "size": 6571136,
+          "sha256": "3b099444c0a3652b9fbc3810f4ab5723e91690400b986d9117798117d9a1d936",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.1.1",
           "buildVersion": "25",
           "date": "2026-12-09T07:53:49Z",
@@ -149,16 +159,6 @@
           "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.0.10/CarWithin-1.0.10-unsigned.ipa",
           "size": 4659063,
           "sha256": "6c8965500f42f71f355fc4d790f7b5bb9443898c1ed4b08b493de42064e40bf7",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.0.9",
-          "buildVersion": "21",
-          "date": "2026-12-03T08:07:57Z",
-          "localizedDescription": "## CarWithin 1.0.9（21）\n\n- **九号自动启动与回连**：开启「仪表自动启动」后，回到车旁，iPhone 连上仪表 Wi-Fi，打开 CarWithin 即可自动启动 CarPlay。需要蓝牙唤醒的车辆先完成配对。离车后再回来，九号 4.3／5 寸支持自动恢复投屏，已通过实车测试。 4.3／5／7 寸分别保存配对记录，配对后自动选车。7 寸仍待实车验证。\n- **浏览器回连**：连接超时会自动重试，回连时优先请求新画面。CarPlay 视频源中断时可尝试在后台恢复，已通过连续切换 Wi-Fi 的测试。\n- **仪表自动启动**：支持部分极核、春风、九号车型，以及台铃 4.3 寸和首驱 4.3 寸。可在「连接设置」打开，默认关闭。\n- **凯越 800X 硬汉（实验）**：新增 592×800 竖屏投屏。加入仪表 Wi-Fi 后启动 CarPlay，再按仪表 ESC 键进入投屏页。感谢 xxjtong 提供适配源码与实车反馈，整合版仍待复测。\n- **首驱仪表**：调整 4.3 寸 JPEG 回连，5 寸提供独立 H.264 和 JPEG 实验档，6.2 寸按仪表上报尺寸协商。持续投屏和回连仍待实车验证。\n- **首帧和 ANT**：改善 CarPlay 首帧与 ANT 实时数据恢复。新 iPhone 首帧兼容性及 BMS 自动测试通过，旧 iPhone 和 ANT 实板待验证。\n\n下载 `CarWithin-1.0.9-unsigned.ipa` 后自行签名安装。覆盖安装请沿用旧版最终 Bundle ID 和兼容的签名配置。最低安装系统为 iOS／iPadOS 16.0。\n\n本次发布包含 iOS 附件。Android APK 补传前，可从 [Android 1.0.7 发布页](https://github.com/xmz28/CarWithin/releases/tag/android-v1.0.7) 下载现有版本。",
-          "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.0.9/CarWithin-1.0.9-unsigned.ipa",
-          "size": 4475283,
-          "sha256": "af01b006b299d93d477aaaa20a9c7ab35ba7c514fb6f88250febf8344c460578",
           "minOSVersion": "16.0"
         }
       ],
@@ -534,6 +534,16 @@
       "category": "developer",
       "screenshots": [],
       "versions": [
+        {
+          "version": "3.3.0",
+          "buildVersion": "1",
+          "date": "2026-12-10T01:26:49Z",
+          "localizedDescription": "- Migrate off LocalDevVPN. Note: our alternative app has delisted itself and is removing loopback functionality, sorry for the interruption while we find another course of action.\r\n- Location simulation and route screen overhaul.\r\n- LiVe AcTiViTiEs! Try a new route simulation then leave the app! (Doesn't work in LC) This was really fun to make lol.\r\n\r\n**Full Changelog**: https://github.com/StikDebug/StikDebug/compare/3.2.2...3.3.0",
+          "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.3.0/StikDebug-3.3.0.ipa",
+          "size": 17353262,
+          "sha256": "c73a89db23e09288816c83e26d68364d48ce32660e55648c72bf30f861e27694",
+          "minOSVersion": "17.4"
+        },
         {
           "version": "3.2.2",
           "buildVersion": "1",
