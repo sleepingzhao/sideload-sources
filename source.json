@@ -112,6 +112,16 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.2.0",
+          "buildVersion": "28",
+          "date": "2026-12-15T07:00:37Z",
+          "localizedDescription": "## CarWithin iOS 1.2.0（28）\n\n- 新增副屏纯地图。停止投屏后，在「设置 → CarPlay → 画面」下方打开开关。手机保留完整 CarPlay，外接屏优先显示导航地图。等待地图或副屏断开时显示主屏，触控请在手机上操作。\n- BMS 悬浮窗新增竖版和「九号右下角」快捷布局。浏览器纯地图和原本支持电池卡片的仪表也能显示电池数据。\n- 改善九号 4.3 寸、5 寸和 7 寸的画面恢复与传输稳定性，优化极核 AE6 Pro 内存管理。本田 NS125LA 出画后可手动恢复仪表投屏页。\n- 新增达锂、天邦达只读实验档，改善陆行电量计断线重连。调整 iOS 16 本机 CarPlay 对时。\n\n### 使用提示\n\n- 所有外接投屏预设共用一个开关，默认关闭。只在手机上使用 CarPlay 时仍显示完整主屏。\n- 浏览器测试版已用苹果地图和高德地图验证。仪表能否出画取决于车机和导航应用，尚未逐车型实测。\n- 需要电池数据时，在「设置 → 电池与 BMS」开启读取和悬浮窗，再进入「BMS 卡片显示」调整布局。仅开启实时活动不会把电池卡片投到地图上。\n\n适用 iOS / iPadOS 16.0 及以上。下载 `CarWithin-1.2.0-unsigned.ipa` 后自行签名。覆盖安装请沿用原 Bundle ID 和兼容签名。\n\n## English\n\n- To show the navigation map on the external screen, stop projection and turn on Map only on secondary display below Display in CarPlay settings. The phone keeps the full touch interface. The main screen appears while waiting for the map or after the secondary stream disconnects.\n- BMS adds a vertical layout and a Ninebot bottom-right shortcut. The map can show battery data in the browser and on dashboards that already support the overlay.\n- Improved video recovery and streaming on 4.3, 5 and 7 inch Ninebot displays and memory use on ZEEHO AE6 Pro. Honda NS125LA users can restore the projection page manually.\n- Added experimental read-only Daly / 100Balance and TianPower profiles, improved LuXing reconnection and adjusted local CarPlay clock sync on iOS 16.\n\nApple Maps and Amap were tested in the browser. Individual dashboard models still need testing. Enable both BMS and its overlay to see battery data. Requires iOS or iPadOS 16.0 or later. Sign the IPA before installing, keeping the previous bundle ID and compatible signing credentials when updating.",
+          "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.2.0/CarWithin-1.2.0-unsigned.ipa",
+          "size": 6662811,
+          "sha256": "153416a9478609477fd7f839022c798184d9caeab3b2cc895ddc577eebd2626b",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.1.3",
           "buildVersion": "27",
           "date": "2026-12-14T02:38:20Z",
@@ -149,16 +159,6 @@
           "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.1.0/CarWithin-1.1.0-unsigned.ipa",
           "size": 6363202,
           "sha256": "6a84bc50e9d6ce4aa162d3ac5a0a59db2a536db5db84afee4671b97bab83baf5",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.0.11",
-          "buildVersion": "23",
-          "date": "2026-12-07T09:27:14Z",
-          "localizedDescription": "# CarWithin iOS 1.0.11（23）\n\n- 新增台铃 7 寸、升仕 150D、极核 AE3／AE3i 5 寸实验档。台铃 7 寸和升仕 150D 已通过模拟仪表测试，仍待实车确认出画。\n- 修正极核 AE5i Pro 与贝纳利 552X 24 款通用档的初始画布。\n- 改善九号 5／7 寸回连。首驱控制通道断开后，如果画面仍能发送，会继续投屏。春风及极核 6.2 寸回连超时后，开启自动启动的设备可在重新检测到仪表时再次启动。\n- 灵动岛与实时活动在全新安装时默认关闭，保留已有设置。\n\n下载 IPA 后用原来的工具签名，覆盖更新时沿用原先的 Bundle ID 和签名配置。IPA 内置本机 CarPlay 所需的 MFi 配件身份。源码构建与开发测试见 [SOURCE-BUILD.md](https://github.com/xmz28/CarWithin/blob/v1.0.11/SOURCE-BUILD.md)。",
-          "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.0.11/CarWithin-1.0.11-unsigned.ipa",
-          "size": 5580347,
-          "sha256": "d51bc1ab23e5cd58c8aa4060a2b809fdac93523e049217fa3ecaad135c39f894",
           "minOSVersion": "16.0"
         }
       ],
