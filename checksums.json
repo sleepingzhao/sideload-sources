@@ -134,14 +134,14 @@
     },
     "StikDebug/StikDebug": {
       "bundleIdentifier": "com.stik.stikdebug",
-      "version": "3.3.0",
+      "version": "3.4.0",
       "buildVersion": "1",
-      "sha256": "c73a89db23e09288816c83e26d68364d48ce32660e55648c72bf30f861e27694",
-      "size": 17353262,
-      "assetName": "StikDebug-3.3.0.ipa",
-      "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.3.0/StikDebug-3.3.0.ipa",
-      "releaseTag": "3.3.0",
-      "releaseDate": "2026-12-10T01:26:49Z"
+      "sha256": "15267b067ee7c7db6d43208fbb644402ee022bc27d1b26ef16247306e88a00aa",
+      "size": 17399661,
+      "assetName": "StikDebug-3.4.0.ipa",
+      "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.4.0/StikDebug-3.4.0.ipa",
+      "releaseTag": "3.4.0",
+      "releaseDate": "2026-12-16T06:07:23Z"
     }
   },
   "skipped": {}

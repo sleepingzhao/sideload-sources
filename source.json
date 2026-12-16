@@ -535,6 +535,16 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "3.4.0",
+          "buildVersion": "1",
+          "date": "2026-12-16T06:07:23Z",
+          "localizedDescription": "* Yet another loopback VPN migration\r\n* Proper Apple TV support\r\n* Misc fixes, including #507\r\n\r\n## What's Changed\r\n* feat: add Swipterm to supported apps by @nekohasekai in https://github.com/StikDebug/StikDebug/pull/505\r\n\r\n## New Contributors\r\n* @nekohasekai made their first contribution in https://github.com/StikDebug/StikDebug/pull/505\r\n\r\n**Full Changelog**: https://github.com/StikDebug/StikDebug/compare/3.3.0...3.4.0",
+          "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.4.0/StikDebug-3.4.0.ipa",
+          "size": 17399661,
+          "sha256": "15267b067ee7c7db6d43208fbb644402ee022bc27d1b26ef16247306e88a00aa",
+          "minOSVersion": "17.4"
+        },
+        {
           "version": "3.3.0",
           "buildVersion": "1",
           "date": "2026-12-10T01:26:49Z",
