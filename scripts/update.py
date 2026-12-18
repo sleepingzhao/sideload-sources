@@ -67,6 +67,7 @@ class IntegrityError(Exception):
 
 class GitHub:
     def __init__(self, token: str | None):
+        self.token = token
         self.session = requests.Session()
         self.session.headers.update(
             {
@@ -112,20 +113,88 @@ class GitHub:
             return response.json()
         raise RuntimeError(f"GitHub API request failed for {path}: {last_error}")
 
+    def download_asset(self, asset: dict[str, Any], destination: Path) -> tuple[str, int]:
+        candidates: list[tuple[str, dict[str, str]]] = []
+        if self.token and asset.get("url"):
+            candidates.append(
+                (
+                    asset["url"],
+                    {
+                        "Accept": "application/octet-stream",
+                        "Authorization": f"Bearer {self.token}",
+                    },
+                )
+            )
+        candidates.append(
+            (asset["browser_download_url"], {"Accept": "application/octet-stream"})
+        )
 
-def download_file(url: str, destination: Path) -> tuple[str, int]:
-    hasher = hashlib.sha256()
-    size = 0
-    with DOWNLOADER.get(url, stream=True, timeout=(30, 300)) as response:
-        response.raise_for_status()
-        with destination.open("wb") as handle:
-            for chunk in response.iter_content(1024 * 1024):
-                if not chunk:
-                    continue
-                handle.write(chunk)
-                hasher.update(chunk)
-                size += len(chunk)
-    return hasher.hexdigest(), size
+        last_error: requests.RequestException | None = None
+        for index, (url, headers) in enumerate(candidates):
+            try:
+                return download_file(url, destination, headers)
+            except requests.RequestException as exc:
+                last_error = exc
+                if index + 1 < len(candidates):
+                    print(f"  download source failed ({exc}); trying fallback URL")
+        assert last_error is not None
+        raise last_error
+
+
+def retry_delay(response: requests.Response | None, attempt: int) -> int:
+    if response is not None:
+        retry_after = response.headers.get("Retry-After")
+        if retry_after:
+            try:
+                return min(max(int(retry_after), 1), 60)
+            except ValueError:
+                pass
+        reset = response.headers.get("x-ratelimit-reset")
+        if reset:
+            try:
+                wait = int(reset) - int(time.time())
+                if 0 < wait <= 60:
+                    return wait
+            except ValueError:
+                pass
+    return min(2 ** (attempt + 1), 30)
+
+
+def download_file(
+    url: str,
+    destination: Path,
+    headers: dict[str, str] | None = None,
+    attempts: int = 4,
+) -> tuple[str, int]:
+    for attempt in range(attempts):
+        try:
+            hasher = hashlib.sha256()
+            size = 0
+            with DOWNLOADER.get(
+                url, headers=headers or {}, stream=True, timeout=(30, 300)
+            ) as response:
+                response.raise_for_status()
+                with destination.open("wb") as handle:
+                    for chunk in response.iter_content(1024 * 1024):
+                        if not chunk:
+                            continue
+                        handle.write(chunk)
+                        hasher.update(chunk)
+                        size += len(chunk)
+            return hasher.hexdigest(), size
+        except requests.RequestException as exc:
+            response = getattr(exc, "response", None)
+            retryable = (
+                response is None
+                or response.status_code in (403, 429)
+                or response.status_code >= 500
+            )
+            if not retryable or attempt == attempts - 1:
+                raise
+            delay = retry_delay(response, attempt)
+            print(f"  download failed ({exc}); retrying in {delay}s")
+            time.sleep(delay)
+    raise RuntimeError(f"download failed for {url}")
 
 
 def download_bytes(url: str) -> bytes | None:
@@ -630,6 +699,21 @@ def build_entry_from_existing(
     return entry
 
 
+def asset_unchanged(
+    previous_checksum: dict[str, Any], asset: dict[str, Any], digest: str
+) -> bool:
+    if previous_checksum.get("assetName") != asset["name"]:
+        return False
+    previous_sha = (previous_checksum.get("sha256") or "").lower()
+    if digest:
+        return digest == f"sha256:{previous_sha}"
+    return (
+        previous_checksum.get("assetId") == asset.get("id")
+        and previous_checksum.get("assetUpdatedAt") == (asset.get("updated_at") or "")
+        and previous_checksum.get("size") == asset.get("size")
+    )
+
+
 def process_app(
     github: GitHub,
     cfg: dict[str, Any],
@@ -652,13 +736,7 @@ def process_app(
     if previous_checksum:
         existing = existing_by_bundle.get(previous_checksum.get("bundleIdentifier", ""))
 
-    if (
-        previous_checksum
-        and existing
-        and digest
-        and digest == f"sha256:{previous_sha}"
-        and previous_checksum.get("assetName") == asset["name"]
-    ):
+    if previous_checksum and existing and asset_unchanged(previous_checksum, asset, digest):
         icon_url = resolve_icon_without_ipa(
             slug, cfg, previous_checksum.get("bundleIdentifier", ""), owner
         )
@@ -670,7 +748,9 @@ def process_app(
         checksum["downloadURL"] = asset["browser_download_url"]
         checksum["releaseTag"] = release.get("tag_name") or ""
         checksum["releaseDate"] = release.get("published_at") or ""
-        print("  unchanged (sha256 matches)")
+        checksum["assetId"] = asset.get("id")
+        checksum["assetUpdatedAt"] = asset.get("updated_at") or ""
+        print("  unchanged (sha256 matches)" if digest else "  unchanged (asset metadata matches)")
         return entry, checksum, False
 
     url = asset["browser_download_url"]
@@ -679,7 +759,7 @@ def process_app(
     temporary_path = Path(temporary.name)
     try:
         print(f"  downloading {url}")
-        sha256, size = download_file(url, temporary_path)
+        sha256, size = github.download_asset(asset, temporary_path)
         if digest and digest != f"sha256:{sha256}":
             raise IntegrityError(
                 f"GitHub reports {digest} but the downloaded file is sha256:{sha256}"
@@ -771,6 +851,8 @@ def process_app(
         "sha256": sha256,
         "size": size,
         "assetName": asset["name"],
+        "assetId": asset.get("id"),
+        "assetUpdatedAt": asset.get("updated_at") or "",
         "downloadURL": url,
         "releaseTag": release.get("tag_name") or "",
         "releaseDate": release.get("published_at") or "",

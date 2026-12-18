@@ -9,7 +9,9 @@
       "assetName": "SideStore.ipa",
       "downloadURL": "https://github.com/SideStore/SideStore/releases/download/0.6.3/SideStore.ipa",
       "releaseTag": "0.6.3",
-      "releaseDate": "2026-05-05T03:59:02Z"
+      "releaseDate": "2026-05-05T03:59:02Z",
+      "assetId": 412460592,
+      "assetUpdatedAt": "2026-05-05T06:46:46Z"
     },
     "LiveContainer/LiveContainer": {
       "bundleIdentifier": "com.kdt.livecontainer",
@@ -20,7 +22,9 @@
       "assetName": "LiveContainer.ipa",
       "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/3.8.0/LiveContainer.ipa",
       "releaseTag": "3.8.0",
-      "releaseDate": "2026-07-17T07:44:20Z"
+      "releaseDate": "2026-07-17T07:44:20Z",
+      "assetId": 480113563,
+      "assetUpdatedAt": "2026-07-17T07:44:09Z"
     },
     "xmz28/CarWithin": {
       "bundleIdentifier": "com.hanlinzhou.SameDeviceCarPlayPoC",
@@ -31,7 +35,9 @@
       "assetName": "CarWithin-1.2.0-unsigned.ipa",
       "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.2.0/CarWithin-1.2.0-unsigned.ipa",
       "releaseTag": "v1.2.0",
-      "releaseDate": "2026-12-15T07:00:37Z"
+      "releaseDate": "2026-12-15T07:00:37Z",
+      "assetId": 883783557,
+      "assetUpdatedAt": "2026-12-15T07:00:29Z"
     },
     "utmapp/UTM": {
       "bundleIdentifier": "com.utmapp.UTM",
@@ -42,7 +48,9 @@
       "assetName": "UTM.ipa",
       "downloadURL": "https://github.com/utmapp/UTM/releases/download/v5.0.9-2/UTM.ipa",
       "releaseTag": "v5.0.9-2",
-      "releaseDate": "2026-11-18T09:03:04Z"
+      "releaseDate": "2026-11-18T09:03:04Z",
+      "assetId": 762886493,
+      "assetUpdatedAt": "2026-11-18T10:09:42Z"
     },
     "XITRIX/iTorrent": {
       "bundleIdentifier": "com.xitrix.iTorrent2",
@@ -53,7 +61,9 @@
       "assetName": "iTorrent.ipa",
       "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.3.0-1/iTorrent.ipa",
       "releaseTag": "v2.3.0-1",
-      "releaseDate": "2026-12-01T13:25:01Z"
+      "releaseDate": "2026-12-01T13:25:01Z",
+      "assetId": 817536762,
+      "assetUpdatedAt": "2026-12-01T13:25:01Z"
     },
     "khcrysalis/Feather": {
       "bundleIdentifier": "thewonderofyou.Feather",
@@ -64,7 +74,9 @@
       "assetName": "Feather.ipa",
       "downloadURL": "https://github.com/claration/feather/releases/download/v2.10.1/Feather.ipa",
       "releaseTag": "v2.10.1",
-      "releaseDate": "2026-12-09T05:49:34Z"
+      "releaseDate": "2026-12-09T05:49:34Z",
+      "assetId": 853853739,
+      "assetUpdatedAt": "2026-12-09T05:18:26Z"
     },
     "rileytestut/Delta": {
       "bundleIdentifier": "com.rileytestut.Delta",
@@ -73,6 +85,8 @@
       "sha256": "2e41f24f617b2e73618b786efadfd9d27a9c9de119e6576caa4b51dd36c2d07e",
       "size": 87734964,
       "assetName": "Delta_1_6.ipa",
+      "assetId": 178880081,
+      "assetUpdatedAt": "2024-07-11T01:03:38Z",
       "downloadURL": "https://github.com/rileytestut/Delta/releases/download/v1.6/Delta_1_6.ipa",
       "releaseTag": "v1.6",
       "releaseDate": "2024-07-11T01:08:23Z"
@@ -86,7 +100,9 @@
       "assetName": "Provenance-3.3.0-iOS.ipa",
       "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/3.3.0/Provenance-3.3.0-iOS.ipa",
       "releaseTag": "3.3.0",
-      "releaseDate": "2026-03-14T02:17:44Z"
+      "releaseDate": "2026-03-14T02:17:44Z",
+      "assetId": 373517352,
+      "assetUpdatedAt": "2026-03-14T02:16:30Z"
     },
     "hrydgard/ppsspp": {
       "bundleIdentifier": "org.ppsspp.ppsspp",
@@ -97,7 +113,9 @@
       "assetName": "PPSSPP-iOS-v2.0.1.ipa",
       "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v2.0.1/PPSSPP-iOS-v2.0.1.ipa",
       "releaseTag": "v2.0.1",
-      "releaseDate": "2026-12-16T20:55:29Z"
+      "releaseDate": "2026-12-16T20:55:29Z",
+      "assetId": 892480313,
+      "assetUpdatedAt": "2026-12-16T21:12:14Z"
     },
     "ish-app/ish": {
       "bundleIdentifier": "app.ish.iSH",
@@ -106,6 +124,8 @@
       "sha256": "74b22a209340c5dc6e94975d8c07e4814ae2299dfe0b62cfa22640090d80f36c",
       "size": 4232682,
       "assetName": "iSH.ipa",
+      "assetId": 109072757,
+      "assetUpdatedAt": "2023-05-20T23:52:43Z",
       "downloadURL": "https://github.com/ish-app/ish/releases/download/builds/494/iSH.ipa",
       "releaseTag": "builds/494",
       "releaseDate": "2023-05-20T23:52:42Z"
@@ -117,6 +137,8 @@
       "sha256": "92523775ad4b7c114ab79a23cf150d86cc5dc59a16f9006e6a4c31d8c463a589",
       "size": 20792685,
       "assetName": "Yattee-1.5.1-iOS.ipa",
+      "assetId": 148329425,
+      "assetUpdatedAt": "2024-01-28T14:44:03Z",
       "downloadURL": "https://github.com/yattee/yattee/releases/download/v1.5.1/Yattee-1.5.1-iOS.ipa",
       "releaseTag": "v1.5.1",
       "releaseDate": "2024-01-28T14:45:07Z"
@@ -130,7 +152,9 @@
       "assetName": "Spotube-ios.ipa",
       "downloadURL": "https://github.com/team-spotube/spotube/releases/download/v6.2.0/Spotube-ios.ipa",
       "releaseTag": "v6.2.0",
-      "releaseDate": "2026-12-08T03:28:41Z"
+      "releaseDate": "2026-12-08T03:28:41Z",
+      "assetId": 845710849,
+      "assetUpdatedAt": "2026-12-07T13:33:20Z"
     },
     "StikDebug/StikDebug": {
       "bundleIdentifier": "com.stik.stikdebug",
@@ -141,7 +165,9 @@
       "assetName": "StikDebug-3.4.0.ipa",
       "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.4.0/StikDebug-3.4.0.ipa",
       "releaseTag": "3.4.0",
-      "releaseDate": "2026-12-16T06:07:23Z"
+      "releaseDate": "2026-12-16T06:07:23Z",
+      "assetId": 888973432,
+      "assetUpdatedAt": "2026-12-16T06:09:21Z"
     }
   },
   "skipped": {}
