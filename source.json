@@ -112,6 +112,16 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.2.2",
+          "buildVersion": "30",
+          "date": "2026-12-21T02:36:20Z",
+          "localizedDescription": "## iOS 1.2.2（30）\n\n本次为 iOS 稳定版更新，重点改善 Wi-Fi 切换后首次启动、连接恢复和仪表兼容性。\n\n- 优化本机 CarPlay 的 Wi-Fi 等待、地址切换恢复和控制连接重试。取消后不会自动重新启动投屏。\n- 自动识别兼容仪表并推荐车型预设，确认后切换，每次打开 App 最多提示一次。\n- 支持从相册读取车型预设二维码、根据仪表协商尺寸调整源画布，优化锁屏、主屏及副屏纯地图恢复。\n- 优化凯越 450RR 曼岛Ⅱ、凯越 800X 旅行版和五羊本田 NWT150 Pro，增加 NWZ150 实验档及可选仪表触控回传。\n- CarLink 新增原厂车机实验连接。通过蓝牙获取网络参数，自动新建或更新 Wi-Fi 预设。实车出画、触控及回连仍待验证。\n\n### 安装与验证\n\n- iOS/iPadOS 16.0+，下载 IPA 后自行签名，覆盖安装时沿用原 Bundle ID 和兼容签名。\n- 已在 iPhone 验证浏览器投屏、声音、触控、锁屏恢复、自动推荐及 Wi-Fi 恢复。切换 Wi-Fi 后首次启动仍有失败轮次，可按日志提示重试。CarLink 已验证扫描、取得网络参数和安卓模拟接收的触控回传，部分连接仍存在黑屏，暂作为实验功能。\n- 1.2.1（29）保留为预发布记录。本次正式版本使用新的版本号和构建号。\n\n## English\n\n- Improves Wi-Fi startup and recovery, including bounded control-connection retry and cancellation handling.\n- Automatically suggests compatible dashboard presets once per app launch and requires confirmation to switch.\n- Adds preset QR import from Photos, negotiated canvas selection and display recovery improvements.\n- Improves selected Kove and Wuyang-Honda dashboards, and adds experimental NWZ150 support and optional PXC touch return.\n- Adds experimental factory-head-unit CarLink setup, BLE network negotiation and automatic Wi-Fi preset selection. Vehicle video and reconnection remain unverified. Initial startup after switching Wi-Fi can still fail in some cases.",
+          "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.2.2/CarWithin-1.2.2-unsigned.ipa",
+          "size": 7233955,
+          "sha256": "6191b65ec9940c9477bdb788bb5a354e53138f35af6d4c848159e267e1a79bab",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.2.0",
           "buildVersion": "28",
           "date": "2026-12-15T07:00:37Z",
@@ -149,16 +159,6 @@
           "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.1.1/CarWithin-1.1.1-unsigned.ipa",
           "size": 6526550,
           "sha256": "591bcf81f9aaee98920cb96bc325632df0df5ecb35ae5fd1552a772428bd4ee3",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.1.0",
-          "buildVersion": "24",
-          "date": "2026-12-08T03:29:35Z",
-          "localizedDescription": "# CarWithin iOS 1.1.0（构建 24）\n\n- **快捷指令**可直接选「启动本机 CarPlay」和「停止 CarPlay」。也可在「自动化」中选定车辆 Wi-Fi，连上后用当前仪表档位启动。\n- **画中画**修复关闭后，本机预览仍残留灰色图标和提示的问题。\n- **仪表适配**新增春风 800MT-X 和无极 250RR 实验档。春风 700MT-ADV 等 EasyConn 档可开启实验性自动启动，收到仪表应答后开始投屏。\n- **CarLink（实验）**新增 iPhone 直连输出。车机配对、出画和触控仍待实车验证。\n- **旧版 iOS**调整 CarPlay 握手和首帧等待，并改善由 iPhone 输出声音时的兼容性。iOS 16 与巨魔安装仍待对应设备实测。\n- **ANT BMS**改善 App 回到前台后的重连。裁剪仪表依赖以缩小安装包，并更新应用内贡献者名单。\n\n## 安装与测试范围\n\n最低安装目标为 iOS／iPadOS 16.0。IPA 需自行签名安装。覆盖安装时沿用之前安装所用的最终 Bundle ID 和兼容签名配置。\n\n已在 iPhone 上验证浏览器出画、触控、Wi-Fi 回连、画中画关闭及快捷指令启停。新增仪表档和 ANT 重连仍需对应设备复测。此次为 iOS 更新。",
-          "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.1.0/CarWithin-1.1.0-unsigned.ipa",
-          "size": 6363202,
-          "sha256": "6a84bc50e9d6ce4aa162d3ac5a0a59db2a536db5db84afee4671b97bab83baf5",
           "minOSVersion": "16.0"
         }
       ],
