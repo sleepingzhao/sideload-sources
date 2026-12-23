@@ -106,16 +106,16 @@
     },
     "hrydgard/ppsspp": {
       "bundleIdentifier": "org.ppsspp.ppsspp",
-      "version": "20000.1.0",
-      "buildVersion": "20000.1.0",
-      "sha256": "3cec72b35df2833e43ec3ca657dad85cccdc17dfe6d0820b2d5bb27270255489",
-      "size": 20507061,
-      "assetName": "PPSSPP-iOS-v2.0.1.ipa",
-      "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v2.0.1/PPSSPP-iOS-v2.0.1.ipa",
-      "releaseTag": "v2.0.1",
-      "releaseDate": "2026-12-16T20:55:29Z",
-      "assetId": 892480313,
-      "assetUpdatedAt": "2026-12-16T21:12:14Z"
+      "version": "20000.2.0",
+      "buildVersion": "20000.2.0",
+      "sha256": "01e05af4df05fe720560fd1de9c3044daaac49a4dd2cb26a4556805d6e5d0c11",
+      "size": 20556282,
+      "assetName": "PPSSPP-iOS-v2.0.2.ipa",
+      "assetId": 923223351,
+      "assetUpdatedAt": "2026-12-22T18:26:10Z",
+      "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v2.0.2/PPSSPP-iOS-v2.0.2.ipa",
+      "releaseTag": "v2.0.2",
+      "releaseDate": "2026-12-22T18:07:30Z"
     },
     "ish-app/ish": {
       "bundleIdentifier": "app.ish.iSH",
