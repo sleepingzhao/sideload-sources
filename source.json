@@ -112,6 +112,16 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.4.0",
+          "buildVersion": "32",
+          "date": "2026-12-28T12:45:02Z",
+          "localizedDescription": "# CarWithin iOS 1.4.0 (32)\n\n**使用本机 CarPlay 的 iPhone 用户请暂缓升级到 iOS 27.4。** 已升级的用户请等待后续适配。浏览器和支持的 Wi-Fi 仪表会自动切换到兼容模式，默认显示 GPS 数字仪表。\n\n- 打开 App 时已有可用 Wi-Fi 地址，浏览器投屏可直接启动。检测到切网或重新获取 IP 时仍会等待地址稳定。\n- 浏览器现在可以打开 http://c.local/。短地址默认开启，可自定义名称。旧默认端口 9888 会迁移到 80，自定义端口保留。\n- 在「设置 → 投屏模式」选择兼容模式，显示 GPS 数字仪表或动态测试画面。混合模式（实验）可将 CarPlay 主屏或副屏地图与 GPS 仪表分屏显示。\n- 改善通话和音频中断期间的投屏恢复。在「反馈与建议」一键导出日志或创建邮件草稿，日志包含应用版本、机型和系统版本。\n- 调整首驱 4.3 寸显示区域，新增春风 800NK 标准版 5 寸、三阳哈士奇 150 和巡弋 250 等车型预设。\n\n短地址需要车机支持 mDNS 并允许局域网访问。打不开时请使用 App 显示的 IP 地址。特斯拉浏览器尚未实车验证。混合模式可能增加发热和延迟，GPS 速度仅供参考。\n\n下载 `CarWithin-1.4.0-unsigned.ipa`，自行签名安装。覆盖升级请沿用原 Bundle ID 和兼容的签名配置。\n\n## English\n\n**If you use on-device CarPlay, hold off on upgrading to iOS 27.4.** On-device CarPlay support is pending. On iOS 27.4, browser and supported Wi-Fi dashboard outputs switch to Compatibility mode with the GPS speedometer by default.\n\n- Browser projection can start immediately when Wi-Fi already has an address at launch. The app still waits for the address to settle after network changes.\n- Open http://c.local/ in a browser. The alias is on by default and can be renamed. The old default port 9888 migrates to 80. Custom ports are retained.\n- Choose Compatibility mode for a GPS speedometer or animated test pattern. Experimental split view pairs the CarPlay home screen or secondary map with the speedometer.\n- Improved handling of calls and audio interruptions. Export logs or draft an email from Feedback. Logs include the app version, device model and OS version.\n- Adjusted the Shouqu 4.3-inch display area and added presets including the CFMOTO 800NK Standard 5-inch, SYM Husky 150 and SYM Cruisym 250.\n\nThe short address requires mDNS and LAN access. If it fails, use the IP address shown in the app. Tesla browsers have not been verified in a vehicle. Split view may increase heat and latency. GPS speed is for reference only.\n\nDownload and sign `CarWithin-1.4.0-unsigned.ipa`. To upgrade in place, keep your previous bundle ID and compatible signing settings.",
+          "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.4.0/CarWithin-1.4.0-unsigned.ipa",
+          "size": 7551605,
+          "sha256": "5a385f2dbd1a984e3f37c84e4f3faa4612bcc376d1ac20bcbca833724389b581",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.3.0",
           "buildVersion": "31",
           "date": "2026-12-25T08:33:16Z",
@@ -150,16 +160,6 @@
           "size": 6616498,
           "sha256": "60e71b16536452dd59ead48456a30a80e489f2d855a888129abb302cafdbb563",
           "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.1.2",
-          "buildVersion": "26",
-          "date": "2026-12-10T14:13:43Z",
-          "localizedDescription": "# CarWithin iOS 1.1.2\n\n## 仪表投屏\n\n- 新增 **五羊本田 NWT150 Pro（2025 款）7 寸仪表实验档**，支持仪表控制确认、时间应答和重连后请求关键帧。 [#288](https://github.com/xmz28/CarWithin/pull/288)\n- 修复 **五羊本田 NWG150** 因缺少通道确认而循环重连的问题。 [#299](https://github.com/xmz28/CarWithin/pull/299)\n- 改善 **无极 250RR** 的拉帧积压和重复送帧，减少由此引起的花屏。 [#302](https://github.com/xmz28/CarWithin/pull/302)\n- 调整 **春风 800MT-X** 的竖屏源画布和图标布局，针对旧版 iOS 上的裁切与底栏重叠。 [#294](https://github.com/xmz28/CarWithin/pull/294)\n\n## 诊断与 BMS\n\n- 在「设置 → 日志 → 调试模式」可查看、分享和清理诊断日志。开启后最多保留 4 天的记录，每天上限 4 MB。关闭后仍可导出简短的诊断日志。 [#296](https://github.com/xmz28/CarWithin/pull/296)\n- **艳阳 BMS** 辅助读取超时后恢复主数据轮询，避免总压等读数停更。 [#260](https://github.com/xmz28/CarWithin/pull/260)\n\n## 安装\n\n- **构建 26**，最低支持 iOS／iPadOS 16.0。下载 `CarWithin-1.1.2-unsigned.ipa` 后用侧载工具签名安装。覆盖升级时沿用之前安装的 Bundle ID 和兼容的签名配置。\n- NWT150 Pro 与 800MT-X 联合测试版已通过维护者兼容性复测。800MT-X 在 iOS 16–18 上的布局效果，以及 250RR 调整后的持续出画表现，仍待对应设备复测。\n\n## English\n\n- Added an experimental preset for the 2025 Wuyang Honda NWT150 Pro 7-inch dashboard.\n- Fixed reconnect loops on the NWG150, improved frame pacing on the Voge 250RR, and adjusted the CFMOTO 800MT-X portrait layout.\n- Added Debug Mode for viewing, sharing, and clearing diagnostic logs. Fixed YanYang BMS polling when an auxiliary read times out.\n- Build 26 requires iOS or iPadOS 16.0 or later. Sign the unsigned IPA before installing. Reuse your existing bundle identifier and a compatible signing setup when updating.",
-          "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.1.2/CarWithin-1.1.2-unsigned.ipa",
-          "size": 6571136,
-          "sha256": "3b099444c0a3652b9fbc3810f4ab5723e91690400b986d9117798117d9a1d936",
-          "minOSVersion": "16.0"
         }
       ],
       "appPermissions": {
@@ -168,7 +168,7 @@
           "NSBluetoothAlwaysUsageDescription": "CarWithin 使用蓝牙连接 CarPlay 设备、配对所选九号车辆并开启仪表导航，以及读取已选 ANT BMS 的电池状态。",
           "NSCameraUsageDescription": "CarWithin 使用相机读取仪表的配对二维码。",
           "NSLocalNetworkUsageDescription": "CarWithin 需要访问本地网络，以接收 CarPlay 音视频，并在你选择时把画面或声音发送给局域网接收设备。",
-          "NSLocationWhenInUseUsageDescription": "CarWithin 仅使用定位权限读取当前 Wi-Fi 名称，不会收集位置坐标。",
+          "NSLocationWhenInUseUsageDescription": "CarWithin 使用定位权限读取当前 Wi-Fi 名称。启用 GPS 仪表时使用定位计算速度，后台投屏时可继续更新。不会保存位置坐标。",
           "NSMicrophoneUsageDescription": "CarWithin 需要使用麦克风，将 Siri 和通话语音传回 iPhone。",
           "NSPhotoLibraryAddUsageDescription": "仅在你选择保存收款码时，将图片添加到相册，不读取相册内容。"
         }
