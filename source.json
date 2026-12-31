@@ -112,6 +112,16 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "1.5.0",
+          "buildVersion": "34",
+          "date": "2026-12-31T07:39:21Z",
+          "localizedDescription": "# CarWithin iOS 1.5.0（34）\n\n**iOS 27.4 暂不支持本机 CarPlay。** 已升级的用户可先使用兼容模式显示 GPS 仪表。\n\n- 在「设置 → 投屏与显示」开启「启动后自动全屏」，iPhone 收到首帧后自动进入全屏。默认关闭，退出后本次投屏重连不会再次自动全屏。\n- CarPlay 图标新增「超大（实验）」档位。实际大小与菜单位置由系统和画布比例决定。\n- 改善音频中断结束后的后台投屏恢复，减少切换蓝牙设备时不必要的扬声器切换。诊断日志增加音频路由和恢复记录。\n\n## 安装与验证\n\n下载 `CarWithin-1.5.0-unsigned.ipa` 后自行签名。覆盖安装请沿用原有 Bundle ID 和兼容的签名方式。IPA 包含 MFi 测试身份，源码包不含该身份。\n\n开发版使用 iPhone 和 Mac 模拟春风 6.2 寸仪表，在模拟音频中断并使监听器失效后，两次均恢复后台画面。真实长通话和不同蓝牙耳机仍需实车验证。",
+          "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.5.0/CarWithin-1.5.0-unsigned.ipa",
+          "size": 7571396,
+          "sha256": "a4f84393cfd2c25a88dd8782525cbd1014d543fcf9ffc1fcd5e834ac0afb7a39",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.4.1",
           "buildVersion": "33",
           "date": "2026-12-30T02:20:15Z",
@@ -149,16 +159,6 @@
           "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.2.2/CarWithin-1.2.2-unsigned.ipa",
           "size": 7233955,
           "sha256": "6191b65ec9940c9477bdb788bb5a354e53138f35af6d4c848159e267e1a79bab",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.2.0",
-          "buildVersion": "28",
-          "date": "2026-12-15T07:00:37Z",
-          "localizedDescription": "## CarWithin iOS 1.2.0（28）\n\n- 新增副屏纯地图。停止投屏后，在「设置 → CarPlay → 画面」下方打开开关。手机保留完整 CarPlay，外接屏优先显示导航地图。等待地图或副屏断开时显示主屏，触控请在手机上操作。\n- BMS 悬浮窗新增竖版和「九号右下角」快捷布局。浏览器纯地图和原本支持电池卡片的仪表也能显示电池数据。\n- 改善九号 4.3 寸、5 寸和 7 寸的画面恢复与传输稳定性，优化极核 AE6 Pro 内存管理。本田 NS125LA 出画后可手动恢复仪表投屏页。\n- 新增达锂、天邦达只读实验档，改善陆行电量计断线重连。调整 iOS 16 本机 CarPlay 对时。\n\n### 使用提示\n\n- 所有外接投屏预设共用一个开关，默认关闭。只在手机上使用 CarPlay 时仍显示完整主屏。\n- 浏览器测试版已用苹果地图和高德地图验证。仪表能否出画取决于车机和导航应用，尚未逐车型实测。\n- 需要电池数据时，在「设置 → 电池与 BMS」开启读取和悬浮窗，再进入「BMS 卡片显示」调整布局。仅开启实时活动不会把电池卡片投到地图上。\n\n适用 iOS / iPadOS 16.0 及以上。下载 `CarWithin-1.2.0-unsigned.ipa` 后自行签名。覆盖安装请沿用原 Bundle ID 和兼容签名。\n\n## English\n\n- To show the navigation map on the external screen, stop projection and turn on Map only on secondary display below Display in CarPlay settings. The phone keeps the full touch interface. The main screen appears while waiting for the map or after the secondary stream disconnects.\n- BMS adds a vertical layout and a Ninebot bottom-right shortcut. The map can show battery data in the browser and on dashboards that already support the overlay.\n- Improved video recovery and streaming on 4.3, 5 and 7 inch Ninebot displays and memory use on ZEEHO AE6 Pro. Honda NS125LA users can restore the projection page manually.\n- Added experimental read-only Daly / 100Balance and TianPower profiles, improved LuXing reconnection and adjusted local CarPlay clock sync on iOS 16.\n\nApple Maps and Amap were tested in the browser. Individual dashboard models still need testing. Enable both BMS and its overlay to see battery data. Requires iOS or iPadOS 16.0 or later. Sign the IPA before installing, keeping the previous bundle ID and compatible signing credentials when updating.",
-          "downloadURL": "https://github.com/xmz28/CarWithin/releases/download/v1.2.0/CarWithin-1.2.0-unsigned.ipa",
-          "size": 6662811,
-          "sha256": "153416a9478609477fd7f839022c798184d9caeab3b2cc895ddc577eebd2626b",
           "minOSVersion": "16.0"
         }
       ],
